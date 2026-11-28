@@ -1,6 +1,6 @@
 ---
 title: Life is cyclic
-modified: 2026-11-26
+modified: 2026-11-28
 ---
 
 > “Life is like a wheel. Sooner or later, it always comes around to where you started again.” — Stephen King
@@ -50,9 +50,7 @@ Some seasons you produce fruit, some seasons you prune, and some seasons you let
 
 ---
 
-[業 (Karma)](https://dictionary.cambridge.org/zht/%E8%A9%9E%E5%85%B8/%E8%8B%B1%E8%AA%9E-%E6%BC%A2%E8%AA%9E-%E7%B9%81%E9%AB%94/karma) is the belief that your actions and choices can shape your life and the next.
-
-自食其果
+[業 (Karma)](https://dictionary.cambridge.org/zht/%E8%A9%9E%E5%85%B8/%E8%8B%B1%E8%AA%9E-%E6%BC%A2%E8%AA%9E-%E7%B9%81%E9%AB%94/karma) is the belief that your actions and choices can shape your life and the next. [^2]
 
 ---
 
@@ -66,7 +64,7 @@ Some seasons you produce fruit, some seasons you prune, and some seasons you let
 
 ---
 
-The [Solstice (至日)](https://en.wikipedia.org/wiki/Solstice) [^2] reminds us: life is a beautiful cycle of _renewal_ and _retreat_, each phase mirroring the other. [^3] Embrace life’s natural rhythms.
+The [Solstice (至日)](https://en.wikipedia.org/wiki/Solstice) [^3] reminds us: life is a beautiful cycle of _renewal_ and _retreat_, each phase mirroring the other. [^4] Embrace life’s natural rhythms.
 
 ---
 
@@ -93,5 +91,6 @@ The [Solstice (至日)](https://en.wikipedia.org/wiki/Solstice) [^2] reminds us:
 [This too shall pass](this-too-shall-pass.md)
 
 [^1]: the ebb and the flow
-[^2]: marks the longest and shortest days of the year
-[^3]: “Renewal” signifies growth, rebirth, and new beginnings, while “Retreat” represents rest, reflection, and introspection.
+[^2]: 自食其果
+[^3]: marks the longest and shortest days of the year
+[^4]: “Renewal” signifies growth, rebirth, and new beginnings, while “Retreat” represents rest, reflection, and introspection.
