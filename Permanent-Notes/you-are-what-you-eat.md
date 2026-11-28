@@ -1,6 +1,6 @@
 ---
 title: You are what you eat
-modified: 2026-11-22
+modified: 2026-11-28
 ---
 
 > “Let food be thy medicine and medicine be thy food.” — Hippocrates [^1]
@@ -308,7 +308,7 @@ Ultimately, the **Limbo—Titrate—Quality** approach is intended to be a **lif
 [^6]: 所有活的食物（Living Food）都含有豐富的酵素，但它有一個特點，就是一旦遇到 50 度以上的高溫，酵素就會被破壞並失去活性，無法再幫助分解食物、促進消化吸收，以及參與新陳代謝等生理作用。
 [^7]: Someone who chooses to eat a vegetarian diet, but who also eats fish and other seafood.
 [^8]: Legumes 莢豆 (plants that produce pods with seeds or beans): peas 豌豆、lentils 扁豆、pinto beans 斑豆
-[^9]: 榛果 Hazelnut、腰果 Cashew (Cashewnuss)、杏仁 Mandel、核桃 Walnuss (Walnut)、開心果 Pistazie (Pistachio)、碧根果/長壽果 Pekan、巴西果 Paranuss、花生 Erdnuss、松子 (Pine Nut)
+[^9]: 榛果 Hazelnut、腰果 Cashew (Cashewnuss)、杏仁 Mandel、核桃 Walnuss (Walnut)、開心果 Pistazie (Pistachio)、胡桃/碧根果/長壽果 Pekan、巴西果 Paranuss、花生 Erdnuss、松子 (Pine Nut)
 [^10]: 是一種將多種蔬菜、水果、堅果等食材混合 (包含不易吞嚥的籽皮部分)，經由調理棒或果汁機攪打成滑順濃汁的營養飲品。
 [^11]: Difference: 有無過濾掉果肉或果渣
 [^12]: 口腹之慾
