@@ -1,6 +1,6 @@
 ---
 title: Money
-modified: 2026-11-14
+modified: 2026-11-28
 ---
 
 > “Money poisons you when you’ve got it, and starves you when you haven’t.” — D. H. Lawrence
@@ -161,7 +161,7 @@ Reasonable Rational
 * 我發現，把錢花在那些很快就消失/一下子就消耗掉/轉瞬即逝的東西上，會讓自己有種受騙的感覺。
 * [Consider spending money as a failure of imagination; a failure to solve problems by smarter means.](https://www.getrichslowly.org/early-retirement-extreme/)
 * [Your need for money is inversely related to your level of skill. Money buys convenience but more importantly, it compensates for lack of skill.](https://earlyretirementextreme.com/why-so-few-succeed.html)
-* [Money can buy happiness_, but in an indirect way._](https://huam.ing/morgan-housel-understand-and-apply-the-psychology-of-money-to-gain-greater-happiness) It’s not money itself that makes you happier. It’s the thing acquired by money that actually makes you happy.
+* [Money can buy happiness, but in an indirect way.](https://huam.ing/morgan-housel-understand-and-apply-the-psychology-of-money-to-gain-greater-happiness) It’s not money itself that makes you happier. It’s the thing acquired by money that actually makes you happy.
 
 	> “Those who say that money can’t buy happiness, never had any.” — Samuel L. Jackson
 
@@ -175,7 +175,7 @@ Reasonable Rational
 	> Before you buy something, ask yourself: Would I buy that thing if I couldn’t tell anyone about it?
 
 * Over the years, I’ve shifted away from buying material things because I’ve realized that owning things means they end up owning your time.
-* The cheapest thing you can buy is nothing. Nothing costs nothing.
+* <mark>The cheapest thing you can buy is nothing. Nothing costs nothing. It’s a reminder that when you don’t buy something, the discount is really 100% off.</mark>
 * A sixty-dollar gadget at half price doesn’t save you thirty dollars. It costs you thirty dollars you weren’t planning to spend.
 * The best uses of money are those that create one of four things in your life: **Time**, **Experiences**, **Purpose**, or **Health**.
 
