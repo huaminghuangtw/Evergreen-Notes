@@ -1,6 +1,6 @@
 ---
 title: Career Advice
-modified: 2026-09-17
+modified: 2026-11-29
 ---
 
 > “I would highly recommend (to) anyone who wants to start a business: first do two years working in somebody else’s small business. You’ll have access to information about revenue, profits, and costs. You might participate in meetings where negotiations happen. You’d work in an environment where you’re an integral part of the team. If you’re just one cog in a machine that has thousands of employees, you don’t really get to learn very much. You’re trained in very narrow and specific skill sets.” — Daniel Priestley
@@ -361,3 +361,7 @@ A “[WTF Notebook](https://www.simplermachines.com/why-you-need-a-wtf-notebook/
 * **時間軸追問**：「那是什麼時候開始的？」
 * **細節追問**：「你剛剛提到的那個情境，可以再具體一點嗎？」
 * **對照追問**：「那跟你現在有什麼不一樣？」
+
+---
+
+[Career Building](https://huam.ing/career-building)
