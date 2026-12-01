@@ -1,6 +1,6 @@
 ---
 title: Judgment is the most important skill in an age of infinite leverage
-modified: 2026-08-22
+modified: 2026-12-01
 ---
 
 > “Good judgment comes from experience, and a lot of experience comes from bad judgment.” — Rita Mae Brown / Will Rogers
@@ -22,6 +22,9 @@ modified: 2026-08-22
 > [“When judgment becomes sufficiently refined, we call it taste.” — Naval Ravikant](https://x.com/naval/status/1715219086735483344)
 
 = 嗅覺 = 品味 = 眼光 = Taste
+
+> 要成為一個有品味的人，光是能從作品中看見美，並理解美在哪裡，還不夠。你必須真正感受到美，並且為之動容。然而，光是有所感受、受到觸動，也還不夠；你還必須能夠辨別不同感受之間細微的差異。
+> — 法國哲學家伏爾泰
 
 ---
 
