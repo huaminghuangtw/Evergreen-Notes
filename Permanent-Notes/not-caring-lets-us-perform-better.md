@@ -1,6 +1,6 @@
 ---
 title: Not caring lets us perform better
-modified: 2026-11-12
+modified: 2026-12-01
 ---
 
 > “If you aim at nothing, you will hit it every time.” — Zig Ziglar
@@ -10,6 +10,10 @@ modified: 2026-11-12
 ---
 
 Don’t Aim. Just Shoot.
+
+---
+
+不帶目標地努力
 
 ---
 
