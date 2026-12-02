@@ -7,9 +7,7 @@ modified: 2026-07-31
 
 ---
 
-| ![](https://images.prismic.io/sketchplanations/71d30e66-9038-498d-8d8c-6bf45cd53760_SP+677+-+The+BS+asymmetry+principle+-+large.png?auto=compress%2Cformat&fit=max&w=1080) |
-| :-: |
-| <sub>Source: [Sketchplanations](https://sketchplanations.com/the-bs-asymmetry-principle)</sub> |
+![](https://images.prismic.io/sketchplanations/71d30e66-9038-498d-8d8c-6bf45cd53760_SP+677+-+The+BS+asymmetry+principle+-+large.png?auto=compress%2Cformat&fit=max&w=1080 "Source: [Sketchplanations](https://sketchplanations.com/the-bs-asymmetry-principle)")
 
 ---
 

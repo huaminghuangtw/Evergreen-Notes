@@ -7,17 +7,11 @@ modified: 2026-09-03
 
 ---
 
-| ![](https://www.monkeyuser.com/2018/focus/79-focus.png) |
-| :-: |
-| <sub>[Source](https://www.monkeyuser.com/2018/focus)</sub> |
+![](https://www.monkeyuser.com/2018/focus/79-focus.png "[Source](https://www.monkeyuser.com/2018/focus)")
 
-| ![](https://pbs.twimg.com/media/FptW1zbXoAEknEE?format=jpg&name=medium) |
-| :-: |
-| <sub>[Source](https://x.com/FerraroRoberto/status/1628991179575504896)</sub> |
+![](https://pbs.twimg.com/media/FptW1zbXoAEknEE?format=jpg&name=medium "[Source](https://x.com/FerraroRoberto/status/1628991179575504896)")
 
-| ![](https://media.huam.ing/image/a46619d22ee3ff2218748684b1cbe819.webp) |
-| :-: |
-| <sub>by Jason Heeris</sub> |
+![](https://media.huam.ing/image/a46619d22ee3ff2218748684b1cbe819.webp "by Jason Heeris")
 
 ![](https://media.huam.ing/image/d0c80df590f2aca5835478eeff947ff1.webp)
 

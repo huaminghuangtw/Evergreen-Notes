@@ -49,9 +49,7 @@ The path of removal
 
 # SpaceX Raptor
 
-| ![](https://media.huam.ing/image/719bd364677580f7ddec9613303754e6.webp) |
-| :-: |
-| <sub>[Source](https://x.com/SpaceX/status/1819772716339339664)</sub> |
+![](https://media.huam.ing/image/719bd364677580f7ddec9613303754e6.webp "[Source](https://x.com/SpaceX/status/1819772716339339664)")
 
 ---
 

@@ -80,9 +80,7 @@ Find a thing that’s so you, that doing it is just a natural extension of you b
 
 ---
 
-| ![](https://media.huam.ing/image/2a6b167ee0a15d96f90a14eb215e2f17.webp) |
-| :-: |
-| <sub>[Source](https://www.lizandmollie.com/)</sub> |
+![](https://media.huam.ing/image/2a6b167ee0a15d96f90a14eb215e2f17.webp "[Source](https://www.lizandmollie.com/)")
 
 > “Don’t measure your life with someone else’s ruler.” — Kevin Kelly
 

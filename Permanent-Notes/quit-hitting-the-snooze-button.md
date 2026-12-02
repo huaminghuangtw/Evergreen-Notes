@@ -13,9 +13,7 @@ modified: 2026-10-02
 
 ---
 
-|           ![](https://media.huam.ing/image/e13cf68748e5c19e3b3f7ed42db54e01.webp)           |
-| :------------------------------------------------------------------------: |
-| <sub>[Source](https://www.instagram.com/p/CBaaq9JH6vF/?img_index=10)</sub> |
+![](https://media.huam.ing/image/e13cf68748e5c19e3b3f7ed42db54e01.webp "[Source](https://www.instagram.com/p/CBaaq9JH6vF/?img_index=10)")
 
 ---
 

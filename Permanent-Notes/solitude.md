@@ -13,9 +13,7 @@ modified: 2026-10-15
 
 ---
 
-|        ![](https://preview.redd.it/7c323bdvs1ae1.jpeg?auto=webp&s=1312a0fd14f3f9243b4b47f4806af4c7e39ca2b4)         |
-| :-----------------------------------------------------------------------------------------------------------------: |
-| <sub>[Being alone is addicting](https://www.reddit.com/r/Adulting/comments/1hpx1d5/being_alone_is_addicting/)</sub> |
+![](https://preview.redd.it/7c323bdvs1ae1.jpeg?auto=webp&s=1312a0fd14f3f9243b4b47f4806af4c7e39ca2b4 "[Being alone is addicting](https://www.reddit.com/r/Adulting/comments/1hpx1d5/being_alone_is_addicting/)")
 
 ---
 

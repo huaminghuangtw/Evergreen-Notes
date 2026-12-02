@@ -3,9 +3,7 @@ title: The Story of the Cracked Pot
 modified: 2026-10-11
 ---
 
-| ![](https://media.huam.ing/image/0e9cb673216f414e9e653943dcd8f54f.webp) |
-| :-: |
-| <sub>不完美就是一種完整。</sub> |
+![](https://media.huam.ing/image/0e9cb673216f414e9e653943dcd8f54f.webp "不完美就是一種完整。")
 
 > There was an old man who lived in a village in India. Every morning, he would place a long stick across his back, hang a water pot from each end, and walk several miles to the river to get fresh water for his family.
 >

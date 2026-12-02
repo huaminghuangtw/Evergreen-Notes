@@ -9,9 +9,7 @@ By [John Ousterhout, Professor of Computer Science at Stanford University](https
 
 From his “[Thoughts for the Weekend](https://web.stanford.edu/~ouster/cgi-bin/cs142-spring12/weekendThoughts.php)”
 
-| ![](https://images.prismic.io/sketchplanations/b623dc8e-4e1a-4318-afe4-4b5e224732d9_177387106997.jpg?auto=format&fit=max&w=640&q=95) |
-| :-: |
-| <sub>[Source](https://sketchplanations.com/a-little-bit-of-slope-makes-up-for-a-lot-of-y-intercept)</sub> |
+![](https://images.prismic.io/sketchplanations/b623dc8e-4e1a-4318-afe4-4b5e224732d9_177387106997.jpg?auto=format&fit=max&w=640&q=95 "[Source](https://sketchplanations.com/a-little-bit-of-slope-makes-up-for-a-lot-of-y-intercept)")
 
 Full script: _[slope vs starting](https://gist.github.com/gtallen1187/e83ed02eac6cc8d7e185)_
 

@@ -7,13 +7,9 @@ modified: 2026-09-17
 
 ---
 
-| ![](https://images.prismic.io/sketchplanations/9757b79c-724f-4faf-8ffd-306b3540748d_SP+785+-+Maslow%E2%80%99s+hierarchy.png?auto=compress%2Cformat&fit=max&w=1080) |
-| :-: |
-| <sub>[Source](https://sketchplanations.com/maslows-hierarchy)</sub> |
+![](https://images.prismic.io/sketchplanations/9757b79c-724f-4faf-8ffd-306b3540748d_SP+785+-+Maslow%E2%80%99s+hierarchy.png?auto=compress%2Cformat&fit=max&w=1080 "[Source](https://sketchplanations.com/maslows-hierarchy)")
 
-| ![](https://imgs.xkcd.com/comics/maslows_pyramid_2x.png) |
-| :-: |
-| <sub>[Source](https://xkcd.com/2988/)</sub> |
+![](https://imgs.xkcd.com/comics/maslows_pyramid_2x.png "[Source](https://xkcd.com/2988/)")
 
 by the psychologist Abraham Maslow in a [1943 paper](https://psychclassics.yorku.ca/Maslow/motivation.htm)
 

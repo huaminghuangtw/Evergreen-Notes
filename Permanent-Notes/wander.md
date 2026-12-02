@@ -7,9 +7,7 @@ modified: 2026-10-20
 
 ---
 
-| ![](https://media.huam.ing/image/962d492e35a6e01fbbc8b6a48f871e3e.webp) |
-| :-: |
-| <sub>[Source](https://unsplash.com/photos/a-narrow-path-winds-through-a-dense-mossy-forest-6AvWsUl_Sjs)</sub> |
+![](https://media.huam.ing/image/962d492e35a6e01fbbc8b6a48f871e3e.webp "[Source](https://unsplash.com/photos/a-narrow-path-winds-through-a-dense-mossy-forest-6AvWsUl_Sjs)")
 
 ---
 

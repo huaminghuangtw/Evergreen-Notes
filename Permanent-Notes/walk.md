@@ -15,9 +15,7 @@ modified: 2026-11-15
 
 ---
 
-| ![](https://media.huam.ing/image/e4b78802e9f27d60cb4d6f1c0c52cfaf.webp) |
-| :-: |
-| <sub>[@hillmanEffectAcuteTreadmill2009]</sub> |
+![](https://media.huam.ing/image/e4b78802e9f27d60cb4d6f1c0c52cfaf.webp "[@hillmanEffectAcuteTreadmill2009]")
 
 ![](https://media.huam.ing/image/fd271c4321d20b72aca51c9638461555.webp)
 
