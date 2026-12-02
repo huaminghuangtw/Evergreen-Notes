@@ -1,6 +1,6 @@
 ---
 title: When in doubt, zoom out
-modified: 2026-10-23
+modified: 2026-12-02
 ---
 
 退一步海闊天空。
@@ -44,6 +44,8 @@ If you think you have it tough, look around.
 # [The Pale Blue Dot](https://huam.ing/pale-blue-dot)
 
 > “Everything that we did and built and wrote and thought and discovered will be forgotten.” — The Fault in Our Stars 生命中美好的缺憾 (2014 film)
+
+> “Tails drive everything — There are 100 billion planets in our galaxy and only one, as far as we know, with intelligent life. The fact that you are reading this book is the result of the longest tail you can imagine. That’s something to be happy about (grateful for).” — Morgan Housel
 
 相對於已經存在 137 億年的宇宙，我們每個人都只是倏忽/轉瞬即逝的存在。人世間的紛爭/擾與煩惱，放在這樣的時間尺度下，全都顯得格外渺小/微不足道。
 
