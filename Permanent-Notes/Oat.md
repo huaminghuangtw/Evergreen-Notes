@@ -20,9 +20,7 @@ Oats are a powerhouse of nutrition, full of soluble fiber (可溶性纖維) [^1]
 
 ---
 
-| ![](https://media.huam.ing/image/a5118a788a3fae38c1eb98c76a1bc0ec.webp) |
-| :-: |
-| <sub>德語中，kernig 表示「硬的、有嚼勁的」，zart 則是「柔軟的」。</sub> |
+![](https://media.huam.ing/image/a5118a788a3fae38c1eb98c76a1bc0ec.webp "德語中，kernig 表示「硬的、有嚼勁的」，zart 則是「柔軟的」。")
 
 * **早餐粥**：鋼鐵切燕麥適合慢煮成粥，搭配堅果、水果，營養豐富。
 * **即食沖泡**：即食燕麥片可直接用熱水沖泡，適合快速補充能量。
