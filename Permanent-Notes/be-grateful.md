@@ -1,9 +1,9 @@
 ---
 title: Be Grateful
-modified: 2026-08-17
+modified: 2026-12-02
 ---
 
-#NEWSLETTER
+> “Tails drive everything — There are 100 billion planets in our galaxy and only one, as far as we know, with intelligent life. The fact that you are reading this book is the result of the longest tail you can imagine. That’s something to be happy about (grateful for).” — Morgan Housel
 
 > “We are all a great deal luckier that we realize, we usually get what we want - or near enough.” — Roald Dahl, Charlie and the Chocolate Factory
 
