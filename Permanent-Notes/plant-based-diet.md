@@ -1,6 +1,6 @@
 ---
 title: Plant-based Diet
-modified: 2026-09-28
+modified: 2026-12-02
 ---
 
 Carnivore vs Vegetarian
@@ -20,7 +20,7 @@ Carnivore vs Vegetarian
 # 羽衣甘藍 (Kale = Leaf Cabb１age)
 
 * ↔ 寬葉羽衣甘藍 (Collard Greens)
-* 有「青菜女王」之稱，和花椰菜一樣也是十字花科家族的一員，被視爲排毒抗癌聖品。
+* 有「青菜女王」之稱，和花椰菜一樣也是十字花科家族的一員，被視為排毒抗癌聖品。
 
 ---
 
