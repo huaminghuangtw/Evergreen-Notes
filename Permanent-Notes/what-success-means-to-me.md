@@ -1,6 +1,6 @@
 ---
 title: What success means to me
-modified: 2026-11-24
+modified: 2026-12-03
 ---
 
 > “The road to success is always under construction.” — Steve Harvey
@@ -62,8 +62,6 @@ Would I want to do this again? If the answer is yes, then it was successful.
 ---
 
 # 成功，是過上自己想要的生活
-
-The most important thing in life is _not having_ what you want, but _knowing_ what you want—figuring it out is everything!
 
 > [“The only true test of intelligence is if you get what you want out of life.” — Naval Ravikant](https://youtu.be/KyfUysrNaco)
 
