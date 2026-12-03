@@ -1,6 +1,6 @@
 ---
 title: Solitude
-modified: 2026-10-15
+modified: 2026-12-02
 ---
 
 > “Solitude gives birth to the original in us.” — Thomas Mann
