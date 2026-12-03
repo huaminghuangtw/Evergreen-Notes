@@ -1,6 +1,6 @@
 ---
 title: Addition by subtraction
-modified: 2026-10-04
+modified: 2026-12-02
 ---
 
 > “Simplify, then add lightness.” — Colin Chapman, founder of Lotus Card
