@@ -1,6 +1,6 @@
 ---
 title: Default Mode Network
-modified: 2026-09-03
+modified: 2026-12-02
 ---
 
 Two modes of thinking:
