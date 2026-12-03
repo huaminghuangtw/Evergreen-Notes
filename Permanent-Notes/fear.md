@@ -1,6 +1,6 @@
 ---
 title: Fear
-modified: 2026-08-28
+modified: 2026-12-02
 ---
 
 > “The only thing we have to fear is fear itself.” — Franklin D. Roosevelt
