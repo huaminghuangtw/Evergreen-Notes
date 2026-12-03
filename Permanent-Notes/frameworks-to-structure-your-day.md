@@ -1,6 +1,6 @@
 ---
 title: Frameworks to structure your day
-modified: 2026-11-13
+modified: 2026-12-03
 ---
 
 > [Live life by design, not default.](https://fs.blog/david-foster-wallace-this-is-water/) [^1] Make each day your masterpiece. How you spend your days is how you spend your life.
@@ -17,7 +17,7 @@ modified: 2026-11-13
 
 	> “Put your life in service to your values rather than putting your time in service to money.” — Vicki Robin, [Your Money or Your Life](https://www.goodreads.com/work/quotes/1509321)
 
-* 生活是全職，工作是兼職；工作是副業，做人才是本業。賺錢是用來改善生活，而不是為了賺錢失去生活。
+* 生活是全職，工作是兼職；工作是副業，做人才是本業。賺錢是用來改善生活，而不是為了賺錢失去生活。過自己想要的生活，而不是被生活奴役。
 
 	> “Don’t let making a living prevent you from making a life.” — John Wooden
 
