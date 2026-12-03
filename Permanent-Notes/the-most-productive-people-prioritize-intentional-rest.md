@@ -1,6 +1,6 @@
 ---
 title: The most productive people prioritize intentional rest
-modified: 2026-11-12
+modified: 2026-12-02
 ---
 
 > “Rest until you feel like playing, then play until you feel like resting.” — Martha Beck
@@ -42,9 +42,9 @@ There’s a simple formula for identifying the highest leverage relaxation for y
 # Eliminate the guilt associated with free time and rest
 
 > The single greatest challenge for any ambitious person is eliminating the guilt associated with rest, slowness, and free time.
-> 
+>
 > Reframe these acts as part of your performance, rather than a reward for your efforts.
-> 
+>
 > You need the well-maintained brakes alongside a strong engine.
 
 * 不要對休息有任何罪惡感。
