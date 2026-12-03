@@ -1,6 +1,6 @@
 ---
 title: How to be a better writer
-modified: 2026-11-12
+modified: 2026-12-02
 ---
 
 > “Either write something worth reading or do something worth writing.” — Benjamin Franklin
@@ -106,25 +106,25 @@ modified: 2026-11-12
 * Always make an outline. Always prep the page.
 
 	> I never sit down and just “start writing.”
-	> 
+	>
 	> Instead, I [Prep The Page](https://www.linkedin.com/posts/nicolascole_i-write-10000-words-every-single-day-my-activity-7309918042874892288-R0Te) with:
-	> 
+	>
 	> * A working title
 	> * Section headers
 	> * Sub-section headers
-	> 
+	>
 	> Then, once I have everything laid out, I’ll start brain-dumping notes inside each section/container.
-	> 
+	>
 	> And I won’t “start writing” until I have 90% of the chess pieces out in front of me, on the page.
 
 	> “Every writing session after this realization, I dedicated five minutes (sometimes more, never less) and wrote out a quick description of what I was going to write that day. Sometimes it wasn’t even a paragraph, just a list of this happens, then that, then that. This one simple change—those five stupid minutes—boosted my word count more than any other single thing I’ve ever done. I went from writing 2k a day to 5k a day within a week without increasing my 6-hour writing block. Some days, I even finished early.” — Rachel Aaron, [2,000 to 10,000: How to Write Faster, Write Better, and Write More of What You Love](https://www.goodreads.com/work/quotes/21879311)
 
 	> [You have to know the general direction of your writing, and let it flow.](https://marisamohi.com/9-tips-for-writing-10000-words-a-day/)
-	> 
+	>
 	> My outlines aren’t very detailed. It’s usually a set of bullet points that are maybe one or two sentences. But this is enough to keep me going to the next point.
-	> 
+	>
 	> And before you ask, yes. You can be more detailed if you want. That will actually make it easier.
-	> 
+	>
 	> The key here is to have the outline available, and to read it before you start each writing sprint so you know what you need to do as you go.
 
 * How to decide what is worth writing about?
@@ -461,7 +461,7 @@ FAST Writing: Find, Assemble, Speak, Teach
 * Another common mistake that beginner writers make is thinking they can only write “unique” ideas. But the truth is that no one ever had an original idea. Originality is myth/overrated. [^10] [^11] [Originality just means hiding your sources.](https://sive.rs/htl23) [Creativity is just connecting things.](https://www.goodreads.com/quotes/1031045-creativity-is-just-connecting-things-when-you-ask-creative-people) New things are usually a combination of existing things. [^12] Everything we come up with is a recombination or a remix of (past) things that came before. All creativity stands on the shoulders of giants. True originality consists not in a new manner, but in a new vision. [^13] — Seek truth, not originality. If you have an idea but think “someone has already done that,” just remember there are 1,010 published biographies of Winston Churchill. It doesn’t matter if it’s already written before, because it hasn’t been written by you. Do it in your own way. Steal like an artist. [^14] Just cite the sources. [^15]
 
 	> 你寫的最重要的文章，是某人閱讀的第二篇文章。
-	> 
+	>
 	> The most important article you write is the second article someone reads.
 
 ![](https://media.huam.ing/image/06b7b6b8fde84d2fc280a31b4ecc278e.webp)
