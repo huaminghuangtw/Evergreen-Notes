@@ -1,6 +1,6 @@
 ---
 title: Self-compassion
-modified: 2026-10-03
+modified: 2026-12-02
 ---
 
 > “The man who renounces himself, comes to himself.” — Ralph Waldo Emerson
