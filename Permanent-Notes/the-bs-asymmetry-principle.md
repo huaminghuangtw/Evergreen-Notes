@@ -1,6 +1,6 @@
 ---
 title: The BS Asymmetry Principle
-modified: 2026-07-31
+modified: 2026-12-02
 ---
 
 > “A lie can travel half way around the world while the truth is putting on its shoes.” — Mark Twain
