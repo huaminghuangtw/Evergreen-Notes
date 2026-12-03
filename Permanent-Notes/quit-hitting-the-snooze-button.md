@@ -1,6 +1,6 @@
 ---
 title: Quit hitting the snooze button
-modified: 2026-10-02
+modified: 2026-12-02
 ---
 
 > “Snooze button is a dream killer. When you press the snooze button, you’re killing your dreams. So, don’t touch the snooze button.” — Jocko Willink
