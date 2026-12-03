@@ -1,6 +1,6 @@
 ---
 title: Habit Stacking
-modified: 2026-09-03
+modified: 2026-12-02
 ---
 
 is a special form of [Implementation Intentions](implementation-intentions.md). Rather than pairing a new habit with a particular time and location, you pair it with an old, current habit (the “anchor” [@foggTinyHabitsSmall2020]).
@@ -14,7 +14,7 @@ The habit stacking formula is:
 You can even combine [temptation bundling](temptation-bundling.md) with habit stacking to create a set of rules to guide your behavior. The habit stacking + temptation bundling formula is:
 
 > 1. After [CURRENT HABIT], I will [HABIT I NEED].
-> 
+>
 > 2. After [HABIT I NEED], I will [HABIT I WANT].
 
 Habit stacking increases the likelihood that you’ll stick with a habit by stacking your new behavior on top of an old one. This process can be repeated to chain numerous habits together, each one acting as the _cue_ for the next.
