@@ -1,6 +1,6 @@
 ---
 title: The Story of the Cracked Pot
-modified: 2026-10-11
+modified: 2026-12-02
 ---
 
 ![](https://media.huam.ing/image/0e9cb673216f414e9e653943dcd8f54f.webp "不完美就是一種完整。")
