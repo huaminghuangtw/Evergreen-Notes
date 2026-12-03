@@ -1,6 +1,6 @@
 ---
 title: Walk
-modified: 2026-11-15
+modified: 2026-12-02
 ---
 
 > “A walk in nature walks the soul back home.” — Mary Davis
