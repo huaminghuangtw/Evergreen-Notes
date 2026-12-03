@@ -1,6 +1,6 @@
 ---
 title: Acceptance and Commitment Therapy
-modified: 2026-07-28
+modified: 2026-12-02
 ---
 
 > “What we resist persists.” — Carl Jung
