@@ -1,6 +1,6 @@
 ---
 title: Learning is the single best investment that you can make for your time
-modified: 2026-11-10
+modified: 2026-12-02
 ---
 
 > “Learning never exhausts the mind.” — Leonardo da Vinci
@@ -221,6 +221,7 @@ True learning requires “[[desirable difficulty]]”—the cognitive effort inv
 * 交錯練習 (Interleaving Practice / Interleaved Learning)
 
 	> “I always work on different manuscripts at the same time. With this method, to work on different things simultaneously, I never encounter any blockages.” — Niklas Luhmann
+
 	* Mixing up different, unrelated topics or types of problems during a single study session helps the brain to seek/make necessary connections
 	* See also: [The Zeigarnik Effect](the-zeigarnik-effect.md)
 * 主動回憶 (Active Recall) [^3]
