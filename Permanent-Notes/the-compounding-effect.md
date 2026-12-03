@@ -1,6 +1,6 @@
 ---
 title: The Compounding Effect
-modified: 2026-09-14
+modified: 2026-12-02
 ---
 
 > Compound interest is the eighth wonder of the world. He who understands it, earns it. He who doesn’t, pays it.” — Albert Einstein
@@ -53,12 +53,12 @@ leads to a [Vicious Cycle (惡性循環)](https://www.google.com/search?q=Viciou
 >
 > 1. **Creative pursuits.** One bestseller or hit song can erase the memory of the ones that didn’t work.
 > 2. **Entrepreneurship.** People rarely remember your failed business ideas, only your winning ones.
-> 
+>
 > In areas like these, your mistakes fade away and the breakthroughs last. But in other areas of life, your reputation is defined by your losses.
 >
 > 1. **Crime.** You can drive safely 364 days a year, but one [DUI](https://www.google.com/search?q=DUI) changes everything.
 > 2. **Ethics and morals.** One unethical decision can ruin a reputation and destroy trust.
-> 
+>
 > In areas like these, your mistakes linger and consistency is rewarded.
 >
 > Some areas of life reward your best day. Others punish your worst day. <mark>Know which situation you’re in, and you can better decide when to be risky and when to play it safe.</mark>
