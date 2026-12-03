@@ -1,6 +1,6 @@
 ---
 title: Just get started
-modified: 2026-08-14
+modified: 2026-12-02
 ---
 
 > “Begin anywhere.” — John Cage
@@ -176,11 +176,11 @@ Work has a sort of _[activation energy](why-is-it-so-hard-to-just-do-the-work.md
 * [用謊言幫助自己冷啟動](https://www.paulgraham.com/greatwork.html#:~:text=It%20will%20probably%20be%20harder%20to%20start%20working%20than%20to%20keep%20working.,How%20hard%20could%20it%20be%3F)
 
 	> 一切事情最難的是開始，開始可能比堅持還要困難。有時候，你需要透過「自我欺騙」才能跨過第一道門檻。但別擔心，這是自然現象，並不是你的錯。
-	> 
+	>
 	> 無論是開始一天，或是開始一個專案，你都需要一定的能量才能啟動。既然「開始」比「堅持」需要更多的能量，那麼我們可以稍微欺騙自己一下，告訴自己：這兩者需要的能量其實並無太大的差別。
-	> 
+	>
 	> 在大部分的情況下，自我欺騙在做成大事的過程中是錯誤的，但這是個例外。當我在早上因為懶惰不想工作的時候，我會騙自己說：「我只是來檢查一下目前的進度。」五分鐘後，我就會發現自己的錯誤，或者需要改正的地方，自然就開始工作了。
-	> 
+	>
 	> 同樣的自我欺騙，也可以用在開始一個新的專案。欺騙自己認為一個專案所需要的工作量與實際情況沒那麼大。很多偉大的成就都是從一句「這事情能有多難？」開始的。
 
 * [“The Physics of Productivity” by James Clear](https://jamesclear.com/physics-productivity)
