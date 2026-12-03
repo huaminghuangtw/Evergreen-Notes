@@ -1,6 +1,6 @@
 ---
 title: Oat
-modified: 2026-09-03
+modified: 2026-12-02
 ---
 
 Oats are a powerhouse of nutrition, full of soluble fiber (可溶性纖維) [^1], quality protein (11–17%), and essential minerals.
