@@ -1,6 +1,6 @@
 ---
 title: Wander
-modified: 2026-10-20
+modified: 2026-12-02
 ---
 
 > “Not all those who wander are lost.” — J.R.R. Tolkien
