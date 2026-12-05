@@ -1,6 +1,6 @@
 ---
 title: Resilience
-modified: 2026-08-03
+modified: 2026-12-05
 ---
 
 > [“Fall for none, rise for all.” — Matshona Dhliwayo](https://www.goodreads.com/quotes/9606859-fall-for-none-rise-for-all)
@@ -65,6 +65,8 @@ Forget all the reasons why it won’t work and believe the one reason why it wil
 
 Resistance, obstacles, and roadblocks lead to growth. “A gem cannot be polished without friction, nor a man perfected without trials.”
 
+> The only way out is through.
+
 ---
 
 [Failures](failing-forward-turns-setbacks-into-stepping-stones.md) are the the practice for success. [Mistakes](a-mistake-repeated-more-than-once-is-a-decision.md) are the portals of discovery. Embracing Challenges and Setbacks. Learn from Adversity.
@@ -92,6 +94,14 @@ Resistance, obstacles, and roadblocks lead to growth. “A gem cannot be polishe
 > It’s silly to try to escape other people’s faults. They are inescapable. Just try to escape your own.
 
 > You should leave another’s wrong where it lies. When insulted, the impetus is on the insulted to be insulted.
+
+---
+
+[Use the Difficulty](https://huam.ing/use-the-difficulty) by Michael Caine
+
+---
+
+[The wound is the place where the Light enters you](https://huam.ing/the-wound-is-the-place-where-the-light-enters-you)
 
 ---
 
