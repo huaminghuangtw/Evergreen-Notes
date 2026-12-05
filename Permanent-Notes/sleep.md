@@ -1,6 +1,6 @@
 ---
 title: Sleep
-modified: 2026-11-22
+modified: 2026-12-04
 ---
 
 > “Sleep is a kindness you give your future self.” — Matthew Walker
@@ -180,6 +180,10 @@ sleep arousals (brief awakenings during the night)
 8. **Eat Early**: Try to have your last meal of the day at least two hours (experiment with 4 and 6 hours before) before bed and avoid large meals close to bedtime. Eating close to bed creates large metabolic demands on your body, causes blood glucose fluctuations, reduces melatonin production, and disrupts your body’s natural process of lowering core body temperature.
 9. **Avoid Stimulants**: Try to avoid caffeine, alcohol, and other stimulants at least 10 hours before sleep. Caffeine has a half life of 6 hours in the blood. That means that consuming a cup of coffee 6 hours before bedtime is equivalent to drinking half a cup immediately before going to bed! Opt for herbal teas or other relaxing drinks in the evening.
 10. **Gather Data**: Track your sleep habits and patterns with a journal or sleep tracker. Use the data to make informed decisions and adjustments to your routine. Continuously monitor and tweak your habits to optimize your sleep quality.
+
+---
+
+犧牲睡眠所換來的成果是即時、看得見的，但犧牲睡眠所付出的代價卻是延遲、看不見的。睡眠不足最大的問題，就是造成更多的睡眠不足。
 
 ---
 
