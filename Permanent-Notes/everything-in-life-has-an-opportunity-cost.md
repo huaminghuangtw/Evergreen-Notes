@@ -1,6 +1,6 @@
 ---
 title: Everything in life has an opportunity cost
-modified: 2026-09-03
+modified: 2026-12-05
 ---
 
 > “The real price of everything, what everything really costs to the man who wants to acquire it, is the toil and trouble of acquiring it.” — Adam Smith, The Wealth of Nations
@@ -23,7 +23,7 @@ Regularly ask: _“What am I giving up by continuing this?”_
 
 ---
 
-Every thought has an opportunity cost. Each decision is a transaction. What [taxes of life](https://dailystoic.com/the-taxes-of-life/) are you happily to pay? Would you trade your life for the ones you read about in books?
+Every Yes has an opportunity cost. Each decision is a transaction. What [taxes of life](https://dailystoic.com/the-taxes-of-life/) are you happily to pay? Would you trade your life for the ones you read about in books?
 
 ---
 
