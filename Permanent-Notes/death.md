@@ -1,6 +1,6 @@
 ---
 title: Death
-modified: 2026-10-18
+modified: 2026-12-05
 ---
 
 > “Dying is active. Dying is not what happens to you. Dying is what you do.” — Stephen Jenkinson, [Die Wise: A Manifesto for Sanity and Soul](https://www.goodreads.com/work/quotes/42243793)
@@ -54,6 +54,8 @@ Mortality
 > [“Almost everything…just fall[s] away in the face of death, leaving only what is truly important…Remembering that you are going to die is the best way I know to avoid the trap of thinking: you have something to lose. You are already naked. There is no reason not to follow your heart.” — Steve Jobs](https://youtu.be/UF8uR6Z6KLc?t=587)
 
 > [“Remembering that I’ll be dead soon is the most important tool I’ve ever encountered to help me make the big choices in life.” — Steve Jobs](https://youtu.be/UF8uR6Z6KLc?t=580)
+
+[死了以後要做什麼？](https://androidsky.netlify.app/lib.tngs.tn.edu.tw_2000/android/new/new-13.html) 問的其實是：離開人世的時候，要留下什麼繼續影響這個世界？「活著的時候要做什麼」，和「死了以後要做什麼」，兩個問題是息息相關的。
 
 Awareness of death is what gives life [meaning](why-we-exist.md). When you truly internalize that your time is finite, the question of what deserves your limited attention becomes urgent and clarifying.
 
