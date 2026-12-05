@@ -1,6 +1,6 @@
 ---
 title: Energy Management
-modified: 2026-11-26
+modified: 2026-12-05
 ---
 
 > “Energy is eternal delight.” — William Blake
@@ -60,6 +60,8 @@ A common failure mode is to treat energy as a fixed budget to be spent conservat
 
 * **Train the capacity** — build physical fitness, emotional resilience, and deep-work stamina through progressive, deliberate practice. Capacity grows only under _load_, and load is sustainable only with _recovery_.
 * **Recover intentionally** — treat [rest](the-most-productive-people-prioritize-intentional-rest.md) as a _productive activity_ rather than the absence of work. Sleep, walks, and unstructured time are not wasted hours; they are the production side of the energy equation ([recharging activities](the-most-productive-people-prioritize-intentional-rest.md)).
+
+The most important metric is energy. One should NOT optimize for getting stuff done, but for feeling energetic _as much as possible_.
 
 There’s no such thing as working too hard. There’s just being under rested. — Don’t focus on energy output. Focus on energy production.
 
