@@ -1,6 +1,6 @@
 ---
 title: How to say NO with grace and style
-modified: 2026-09-03
+modified: 2026-12-05
 ---
 
 # General Principle
@@ -37,6 +37,8 @@ Just pause, raise an eyebrow, and look at them in silence—Oftentimes when you 
 If you have/want to say no to something, do it immediately. That gives the asker maximum time to find alternatives. A short, polite, timely rejection is much more valuable than a delayed, in-depth rejection.
 
 # “No, thanks.”
+
+**No is a full sentence.**
 
 Just say “I don’t feel like doing X. / I don’t want to do X.” (I don’t have to offer you an excuse. “No, thanks.” should be a sufficient enough answer.)
 
