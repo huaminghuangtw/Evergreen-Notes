@@ -1,6 +1,6 @@
 ---
 title: Why we exist
-modified: 2026-11-29
+modified: 2026-12-05
 ---
 
 > [“The purpose of life is to discover your gift. The work of life is to develop it. The meaning of life is to give your gift away.” — David Viscott](https://www.goodreads.com/quotes/7407260-the-purpose-of-life-is-to-discover-your-gift-the)
@@ -201,6 +201,8 @@ is a self-discovery tool used primarily in Christian contexts to help individual
 ---
 
 # Outlive
+
+[死了以後要做什麼？](https://androidsky.netlify.app/lib.tngs.tn.edu.tw_2000/android/new/new-13.html) 問的其實是：離開人世的時候，要留下什麼繼續影響這個世界？「活著的時候要做什麼」，和「死了以後要做什麼」，兩個問題是息息相關的。
 
 > The sad part is, that I will probably end up loving you without you for much longer than I loved you when I knew you. Some people might find that strange. But the truth of it is that the amount of love you feel for someone and the impact they have on you as a person, is in no way relative to the amount of time you have known them.” — Ranata Suzuki
 
