@@ -1,6 +1,6 @@
 ---
 title: How to prepare for a marathon
-modified: 2026-11-25
+modified: 2026-12-05
 ---
 
 > [“The work is behind the scene. Competition is the easy part.” — Usain Bolt](https://youtu.be/LEIxpcYukqc?t=113s) [^1]
@@ -222,7 +222,11 @@ A rising heart rate means you need more easy miles. Easy runs build aerobic fitn
 	* Half marathon checkpoint: At 13.1 miles, check your elapsed time against your calculator’s target. If you’re more than 30 seconds ahead, you’ve been running too fast and need to pull back immediately. If you’re within 30 seconds either way, you’re executing perfectly.
 	* The proper strategy is to target a pace 5 to 10 seconds per mile slower than your goal pace for the first three or four miles. It will feel painfully/absurdly slow. It’s the right call. Just trust your splits.
 	* The payoff: Runners who execute a negative split race pass people in the final miles. They don’t get passed. That sensation — moving through a field of people who went out too fast — is one of the best feelings in marathon running.
-* 賽前三天開始做 [What Happened When One Runner Tried a 1-Month Walking Challenge]([https://www.runnersworld.com/runners-stories/a71536278/one-month-walking-challenge/](https://www.runnersworld.com/runners-stories/a71536278/one-month-walking-challenge/))，要吃到體重公斤數的「八倍」公克數。
+* 賽前三天開始做肝醣超補，要吃到體重公斤數的「八倍」公克數。
+	* 白飯、壽司、義大利麵、香蕉、吐司、地瓜、馬鈴薯、運動飲料
+	* 暫時減少：
+		* 高纖維 の 燕麥、糙米、全穀物、大量蔬菜、豆類
+		* 高油脂 の 堅果、花生醬
 
 ---
 
