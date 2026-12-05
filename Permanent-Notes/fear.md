@@ -1,6 +1,6 @@
 ---
 title: Fear
-modified: 2026-12-02
+modified: 2026-12-05
 ---
 
 > “The only thing we have to fear is fear itself.” — Franklin D. Roosevelt
@@ -38,8 +38,6 @@ modified: 2026-12-02
 If you can’t beat the fear, do it scared.
 
 If you want something, do it. If you want something, but you’re scared, do it scared.
-
-![](https://ozo.art/_next/image?url=%2F2-options.png&w=3840&q=75 "Source: [Janis Ozolins](https://ozo.art/)")
 
 ---
 
