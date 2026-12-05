@@ -1,6 +1,6 @@
 ---
 title: How to be a better writer
-modified: 2026-12-02
+modified: 2026-12-05
 ---
 
 > “Either write something worth reading or do something worth writing.” — Benjamin Franklin
@@ -156,7 +156,7 @@ modified: 2026-12-02
 
 	> “Writing a very personal journey, but that doesn’t mean it has to be a slow one. Sometimes, all it takes is a new way of looking at the problem to change everything.” — Rachel Aaron, [2,000 to 10,000: How to Write Faster, Write Better, and Write More of What You Love](https://www.goodreads.com/work/quotes/21879311)
 
-	> [“A lot of good writing makes points that people already intuitively know but haven’t yet put into words. [^4] It works because readers learn something new without having to expend much energy questioning whether it’s true. The alternatives are points that are ==obvious and well known (boring)== or ==something that’s non-obvious and unknown (often takes too much effort to understand and impatient readers leave)==.” — Morgan Housel](https://collabfund.com/blog/little-rules-about-big-things/)
+	> [“A lot of good writing makes points that people already intuitively know but haven’t yet put into words. [^4] It works because readers learn something new without having to expend much energy questioning whether it’s true. The alternatives are points that are **obvious and well known (boring)** or **something that’s non-obvious and unknown (often takes too much effort to understand and impatient readers leave)**.” — Morgan Housel](https://collabfund.com/blog/little-rules-about-big-things/)
 
 	> “Like most blogs worth my attention, this blog is updated only infrequently. That is because the authors of blogs worth my attention only post when they have something to say that is true, relevant and not already known by their audience. Most of the human race does not have the skill to know when an idea has these three properties. The skill is particularly rare in the fields of politics and economics, which is why this blog is such a rare and valuable thing.” — Richard Hollerith
 
