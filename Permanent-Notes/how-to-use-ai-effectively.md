@@ -1,6 +1,6 @@
 ---
 title: How to use AI effectively
-modified: 2026-09-30
+modified: 2026-12-05
 ---
 
 > The dumbest person you know is currently being told “You’re absolutely right!” by ChatGPT.
@@ -32,6 +32,7 @@ AI is not just a tool, but an extension of our will, allowing us to accomplish f
 
 * 人類的價值：定義問題＋用全域視野調度 AI 工具
 * 人：決定什麼是對的事；AI：負責把事情給做對
+* 越來越多事情變得可以做，懂得如何取捨、[說不](how-to-say-no-with-grace-and-style.md)，決定 [不做](focus-is-about-saying-no.md) 哪些事情，就變得至關重要。[^2] [^3]
 
 ---
 
@@ -66,17 +67,17 @@ Develop an _[experimental mindset](the-growth-mindset.md)_ when using AI—treat
 
 # For software development
 
-AI tools are a force multiplier. **Not for code generation** [^2], but for the hardest part of software development: learning new things, and _applying them appropriately_. **Don’t use it solely to gather information.** Treat it as a personalized learning companion/tutorial to explore ideas and deepen your understanding of key concepts. [^3] Be sure to [take notes](note-taking.md) along the way.
+AI tools are a force multiplier. **Not for code generation** [^4], but for the hardest part of software development: learning new things, and _applying them appropriately_. **Don’t use it solely to gather information.** Treat it as a personalized learning companion/tutorial to explore ideas and deepen your understanding of key concepts. [^5] Be sure to [take notes](note-taking.md) along the way.
 
 ---
 
-**Never consume “LLM copy-pasta” without scrutiny.** [^4] Always validate the information and think critically using your own understanding.
+**Never consume “LLM copy-pasta” without scrutiny.** [^6] Always validate the information and think critically using your own understanding.
 
 > In my opinion, the biggest issue is the complete lack of problem-solving and debugging skills. The second is an over-reliance—you can’t do anything without it guiding you step by step.
 
 ---
 
-A good LLM serves as a great groove-greaser / a productivity catalyst—helping you dive into focused work (e.g., boilerplates) or more informed research faster. It’s invaluable for <mark>filling in the gaps</mark>. [^5] For example, onboarding faster into unfamiliar codebases—ask AI to explain, summarize, or navigate the code.
+A good LLM serves as a great groove-greaser / a productivity catalyst—helping you dive into focused work (e.g., boilerplates) or more informed research faster. It’s invaluable for <mark>filling in the gaps</mark>. [^7] For example, onboarding faster into unfamiliar codebases—ask AI to explain, summarize, or navigate the code.
 
 ---
 
@@ -109,7 +110,9 @@ A good LLM serves as a great groove-greaser / a productivity catalyst—helping 
 	* Add images or screenshots to your prompt.
 
 [^1]: 修潤，而非生成。
-[^2]: Why? They often hallucinate confidently.（一本正經地胡說八道/講幹話、似是而非、包裝得煞有其事）
-[^3]: Surface knowledge is easy. Real knowledge still has to be earned.
-[^4]: Even when you copy code from elsewhere, you should always type it out manually. Why? It helps reinforce the syntax and structure in your mind. By physically typing the code, you engage more actively with it, which can lead to better understanding and retention.
-[^5]: Most of a software engineer’s work doesn’t involve writing everything from scratch, but rather adapting new requirements into layers of code shaped by generations of other engineers. In these situations, what’s truly needed is **[patience](a-man-who-is-a-master-of-patience-is-master-of-everything-else.md)**—and a deep understanding of how others have built and thought through the system.
+[^2]: [當我們什麼都能做，還知道自己想做什麼嗎？](https://ryo.lu/journal/when-we-can-do-anything)
+[^3]: [用 AI 開發的三個體悟](https://wiwi.blog/blog/three-ai-takeaways)
+[^4]: Why? They often hallucinate confidently.（一本正經地胡說八道/講幹話、似是而非、包裝得煞有其事）
+[^5]: Surface knowledge is easy. Real knowledge still has to be earned.
+[^6]: Even when you copy code from elsewhere, you should always type it out manually. Why? It helps reinforce the syntax and structure in your mind. By physically typing the code, you engage more actively with it, which can lead to better understanding and retention.
+[^7]: Most of a software engineer’s work doesn’t involve writing everything from scratch, but rather adapting new requirements into layers of code shaped by generations of other engineers. In these situations, what’s truly needed is **[patience](a-man-who-is-a-master-of-patience-is-master-of-everything-else.md)**—and a deep understanding of how others have built and thought through the system.
