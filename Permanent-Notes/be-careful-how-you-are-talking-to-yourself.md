@@ -1,6 +1,6 @@
 ---
 title: Be careful how you are talking to yourself
-modified: 2026-07-27
+modified: 2026-12-05
 ---
 
 > “Be careful how you are talking to yourself because you are listening.” — Lisa M. Hayes
@@ -19,7 +19,7 @@ modified: 2026-07-27
 
 ---
 
-![](https://d502jbuhuh9wk.cloudfront.net/orgData/6648d24a89175914ef089aa7/pages/assets/images/BcGVo2607.png)
+![](https://media.huam.ing/image/fc8a57594cc52d5c3b6a4502449fcd8f.webp "圖片來源：[Harsh Darji](https://harshdarji.graphy.com/)")
 
 ---
 
@@ -37,7 +37,7 @@ Never say, I’ll never…
 
 ---
 
-永遠不要看輕自己。
+一切都是由內而外，永遠不要看輕自己。
 
 ---
 
