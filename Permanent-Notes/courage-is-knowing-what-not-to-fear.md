@@ -39,8 +39,7 @@ modified: 2026-12-05
 
 > “I don’t know what is going to happen next year, no one does. But that’s OK. I can handle it, I decide. It’s just a harder gear, and I am ready. All I have to do is take a deep breath and ride.” — Meg Medina, [Merci Suárez Changes Gears](https://www.goodreads.com/work/quotes/50140884)
 
-> “How do you get through? Sometimes you don't survive whole, you just survive in part. But the grandeur of life is that attempt. It's not about that solution. It is about being as fearless as one can, and behaving as beautifully as one can, under completely impossible circumstances.” — Toni Morrison
-
+> “How do you get through? Sometimes you don’t survive whole, you just survive in part. But the grandeur of life is that attempt. It’s not about that solution. It is about being as fearless as one can, and behaving as beautifully as one can, under completely impossible circumstances.” — Toni Morrison
 
 ---
 
