@@ -1,6 +1,6 @@
 ---
 title: Be careful how you are talking to yourself
-modified: 2026-12-05
+modified: 2026-12-09
 ---
 
 > “Be careful how you are talking to yourself because you are listening.” — Lisa M. Hayes
