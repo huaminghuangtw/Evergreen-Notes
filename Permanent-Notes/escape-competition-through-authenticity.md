@@ -1,6 +1,6 @@
 ---
 title: Escape competition through authenticity
-modified: 2026-12-02
+modified: 2026-12-10
 ---
 
 > “Everything popular is wrong.” — Oscar Wilde
@@ -64,6 +64,10 @@ Find a thing that’s so you, that doing it is just a natural extension of you b
 [Your best performances will come when you are working in a way that is a full expression of you. The work becomes a natural display of your personality. This is when you not only get better results, but also love the activity — because in doing the craft, you feel alive.](https://jamesclear.com/3-2-1/january-30-2025)
 
 [Specific Knowledge](specific-knowledge.md)
+
+---
+
+越鼓勵競爭，越容易體驗到嫉妒和 [匱乏](scarcity-creates-a-mindset-that-perpetuates-scarcity.md)
 
 ---
 
