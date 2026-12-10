@@ -1,6 +1,6 @@
 ---
 title: Leaders are readers
-modified: 2026-10-12
+modified: 2026-12-10
 ---
 
 > “Not all readers are leaders, but all leaders are readers.” — Harry S. Truman
@@ -182,6 +182,12 @@ Prefer “audiobooks” over “physical books”. Research shows that listening
 ---
 
 Reach out to writers—whether bestselling authors or niche bloggers—whose work resonates with you. This helps deepen your understanding. Additionally, you foster real human connection and open unexpected doors to potential mentorships, collaborations, or friendships. Most readers remain silent, your gratitude will be rare—and memorable.
+
+---
+
+The Collection of Unread Books - [Antilibrary](antilibrary.md)
+
+---
 
 [^1]: _“Reading should be a pleasure, not a chore.” — Joan Rivers_
 [^2]: **THIEVES:** (1) Title (2) Headings (3) Introduction (4) Emphasized words (i.e., bold and italicized words) (4) Visual Aids (5) End of Chapter Questions (6) Summary
