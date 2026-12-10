@@ -1,6 +1,6 @@
 ---
 title: Failing forward turns setbacks into stepping stones
-modified: 2026-10-26
+modified: 2026-12-10
 ---
 
 > “A stumble may prevent a fall.” — Gretchen Rubin
@@ -49,8 +49,9 @@ If you want to _win_, you have to _lose_ first. All _success_ begins with _failu
 
 > “The secret of winners is that failure inspires winning; thus, they’re not afraid of losing. Repeating Fran Tarkenton’s quote, “[Winning means being unafraid to lose.](https://www.goodreads.com/quotes/8707636-winning-means-being-unafraid-to-lose)” People like Fran Tarkenton are not afraid of losing, because they know who they are. They hate losing, so they know that losing will only inspire them to become better. There is a big difference between _hating losing_ and _being afraid to lose_.” — Robert Kiyosaki, Rich Dad Poor Dad
 
-* Failure is not the opposite of success, it’s part of success. Failure is success in progress.
+* The faster you fail, the faster you will succeed.
 * Success comes from turning _setbacks_ into _comebacks_.
+* Failure is not the opposite of success, it’s part of success. Failure is success in progress.
 * 失敗是成功的近義詞。成功的反義詞不是失敗，而是 [平庸](the-fight-against-normalcy.md)。
 * 如果一直為失敗找理由，等於是不給自己機會成功。
 * 失敗是夢想的分歧點。人在這瞬間體認到自己的無能為力，但也因此成就一股強大的心靈力量 — 也就是陷入絕望的能力。
