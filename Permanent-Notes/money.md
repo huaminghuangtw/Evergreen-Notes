@@ -1,6 +1,6 @@
 ---
 title: Money
-modified: 2026-11-28
+modified: 2026-12-10
 ---
 
 > “Money poisons you when you’ve got it, and starves you when you haven’t.” — D. H. Lawrence
@@ -10,6 +10,8 @@ modified: 2026-11-28
 ---
 
  [@houselPsychologyMoneyTimeless2020]
+
+> 每個人對錢的決定，都藏著他走過的年代。
 
 > People do some crazy things with money. But no one is crazy. […] Everyone has their own unique experience with how the world works. And what you’ve experienced is more compelling than what you learn second-hand. So all of us—you, me, everyone—go through life anchored to a set of views about how money works that vary wildly from person to person. What seems crazy to you might make sense to me. […] We all make decisions based on our own unique experiences that seem to make sense to us in a given moment. [^1] [^2]
 
