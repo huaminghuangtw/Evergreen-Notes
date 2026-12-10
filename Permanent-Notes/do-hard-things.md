@@ -1,6 +1,6 @@
 ---
 title: Do hard things
-modified: 2026-10-19
+modified: 2026-12-10
 ---
 
 > “Difficulties strengthen the mind, as labor does the body.” — Seneca
@@ -63,15 +63,13 @@ Hard means worry: if you’re not worrying that something you’re making will c
 
 ---
 
-It’s better to be a warrior in the garden than a gardener at war.
-
----
-
 Stop wanting things to be easy. Prepare for them to be hard.
 
 ---
 
 # The Warrior in the Garden
+
+> [!note] It’s better to be a warrior in the garden than a gardener at war.
 
 One day, a young warrior was walking to his training when he spotted his teacher, a master warrior, tending to plants in the garden.
 
