@@ -1,6 +1,6 @@
 ---
 title: Focus is about saying no
-modified: 2026-08-24
+modified: 2026-12-11
 ---
 
 > [“Focus is about saying no.” — Steve Jobs](https://youtu.be/H8eP99neOVs)
@@ -9,7 +9,7 @@ modified: 2026-08-24
 
 > “He who chases two hares catches neither.” — Desiderius Erasmus
 
-> “Take a simple idea, and take it seriously.” — Charlie Munger
+> “There is an old two-part rule that often works wonders in business, science, and elsewhere: 1) Take a simple, basic idea, and 2) take it very seriously.” — Charlie Munger
 
 > [“People think focus means saying yes to the thing you’ve got to focus on. But that’s not what it means at all. It means saying no to the hundred other good ideas that there are. You have to pick carefully. I’m actually as proud of the things we haven’t done as the things I have done. Innovation is saying no to 1,000 things.” — Steve Jobs](https://www.goodreads.com/quotes/629613-people-think-focus-means-saying-yes-to-the-thing-you-ve)
 
