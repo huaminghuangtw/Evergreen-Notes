@@ -1,6 +1,6 @@
 ---
 title: Money
-modified: 2026-12-10
+modified: 2026-12-11
 ---
 
 > “Money poisons you when you’ve got it, and starves you when you haven’t.” — D. H. Lawrence
@@ -50,7 +50,7 @@ Reasonable Rational
 * Contentment is the greatest wealth.
 * [True wealth is found not in attaining more, but in discovering enough.](https://x.com/SahilBloom/status/1571500995326185475)
 * Financial freedom is a feeling, not a reality.
-* 所謂的富裕，只有知足的人才能深切體會。不知足的人、以及徹頭徹尾感到不足的人，縱使再富裕優渥的生活，他們也感受不到。
+* 所謂的富裕，只有知足的人才能深切體會。貪得無厭、不知足的人，以及徹頭徹尾感到匱乏的人，縱使再富裕優渥的生活，他們也感受不到。
 * **Marginal Utility:** [Beyond a certain point, having more money will not lead to more security, freedom, and happiness.](https://www.givingwhatwecan.org/blog/can-money-buy-happiness) In fact, these things do not come from more money. They come from knowing when to stop.
 
 	> See: [The Mexican Fisherman](https://huam.ing/the-mexican-fisherman)
