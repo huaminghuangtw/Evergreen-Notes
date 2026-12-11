@@ -1,6 +1,6 @@
 ---
 title: The Compounding Effect
-modified: 2026-12-02
+modified: 2026-12-11
 ---
 
 > Compound interest is the eighth wonder of the world. He who understands it, earns it. He who doesn’t, pays it.” — Albert Einstein
