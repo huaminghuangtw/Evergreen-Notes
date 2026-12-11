@@ -1,6 +1,6 @@
 ---
 title: Career Advice
-modified: 2026-11-29
+modified: 2026-12-11
 ---
 
 > “I would highly recommend (to) anyone who wants to start a business: first do two years working in somebody else’s small business. You’ll have access to information about revenue, profits, and costs. You might participate in meetings where negotiations happen. You’d work in an environment where you’re an integral part of the team. If you’re just one cog in a machine that has thousands of employees, you don’t really get to learn very much. You’re trained in very narrow and specific skill sets.” — Daniel Priestley
@@ -35,6 +35,8 @@ Networking is saying “I’m friends with you to hopefully leverage your influe
 Networking is not about connecting yourself to others, but connecting other people to other people.
 
 When you meet someone that you want a relationship with, you gotta think how can I add value to their life. Not vice versa
+
+**能幫到你的人，不是人脈；你能幫到的人，才是人脈。**
 
 ---
 
