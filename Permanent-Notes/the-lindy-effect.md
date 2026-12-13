@@ -1,9 +1,9 @@
 ---
 title: The Lindy Effect
-modified: 2026-09-03
+modified: 2026-12-12
 ---
 
-The Lindy Effect is a concept that suggests the future life expectancy of non-perishable things is proportional to their current age. In other words, the longer something has existed, the more likely it is to continue existing.
+[The Lindy Effect](https://en.wikipedia.org/wiki/Lindy_effect) is a concept that suggests the future life expectancy of non-perishable things is proportional to their current age. In other words, the longer something has existed, the more likely it is to continue existing.
 
 Unlike living organisms, the Lindy Effect applies to things that do not have a natural lifespan, such as cultural artifacts, knowledge, and technologies.
 
