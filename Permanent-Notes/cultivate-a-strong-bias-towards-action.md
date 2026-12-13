@@ -1,6 +1,6 @@
 ---
 title: Cultivate a strong bias towards action
-modified: 2026-10-11
+modified: 2026-12-12
 ---
 
 > “To be is to do.” — Immanuel Kant
@@ -155,6 +155,8 @@ Every single thing you want in life is on the other side of something you don’
 ---
 
 # Later You’ll Be Dead
+
+> “The most common mistake I see is that we delay action on the one-time windows and panic over the repeatable ones. We say later about the windows that don’t have a later. And we say it’s too late about the windows we can reopen anytime.“ — Sahil Bloom, _[The Windows of Life](https://www.sahilbloom.com/newsletter/the-windows-of-life)_
 
 One day, you’ll be gone. Life is full of ‘laters.’
 
