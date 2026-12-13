@@ -1,6 +1,10 @@
 ---
 title: Reticular Activating System
-modified: 2026-09-03
+modified: 2026-12-12
+---
+
+> Tell your mind exactly what you want, use detailed, descriptive, positive, powerful words.” — Marisa Peer
+
 ---
 
 The Reticular Activating System (RAS) is a network of neurons in the brainstem that acts as a filter between the conscious and subconscious mind. It acts like a **gatekeeper for attention**. Every second, it filters a massive amount of sensory information to determine _what is important_ and passes only that information to your conscious awareness.
