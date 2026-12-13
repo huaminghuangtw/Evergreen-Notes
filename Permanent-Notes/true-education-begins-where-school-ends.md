@@ -1,6 +1,6 @@
 ---
 title: True education begins where school ends
-modified: 2026-09-03
+modified: 2026-12-13
 ---
 
 > “There is only one good, knowledge, and one evil, ignorance.” — Socrates
@@ -18,6 +18,8 @@ modified: 2026-09-03
 > “The most important thing we learn at school is the fact that the most important things can’t be learned at school.” — Haruki Murakami, [What I Talk About When I Talk About Running](https://www.goodreads.com/work/quotes/2475030)
 
 > “When you stop learning you start dying.” — Albert Einstein
+
+> “Being ignorant is not so much a shame, as being unwilling to learn.” — Benjamin Franklin
 
 > 畢業是站在制度性學習的終點、自主性學習的起點。
 > — 龍應台
