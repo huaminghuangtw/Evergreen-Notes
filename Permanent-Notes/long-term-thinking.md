@@ -1,6 +1,6 @@
 ---
 title: Long-Term Thinking
-modified: 2026-11-28
+modified: 2026-12-13
 ---
 
 > 欲知前世因，今生受者是，欲知來世果，今生作者是。
@@ -33,6 +33,10 @@ Long-term thinking changes your short-term actions.
 * When you intend to stay injury-free for the long term, it changes the type of workouts you do.
 
 **Build what lasts.**
+
+---
+
+[The Mountain & The Pebbles](the-mountain-and-the-pebbles.md)
 
 [^1]: What’s right for you today is determined by what you’ve been doing lately.
 [^2]: 自食其果
