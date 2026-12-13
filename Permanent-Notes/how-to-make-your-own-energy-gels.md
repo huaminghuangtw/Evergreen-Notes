@@ -1,6 +1,6 @@
 ---
 title: How to Make Your Own Energy Gels
-modified: 2026-08-13
+modified: 2026-12-12
 ---
 
 * The key ingredient in most gels is a carbohydrate powder called [maltodextrin](maltodextrin.md). It’s a white powder that looks a lot like flour and has virtually no taste to the tongue.
@@ -8,7 +8,7 @@ modified: 2026-08-13
 
 # Ratio
 
-Maltodextrin : Fructose ≈ 1:1
+Maltodextrin : Fructose ≈ 1 : 1
 
 > 「麥芽糊精」與「果糖」搭配使用，可利用到不同的腸道運輸通道（SGLT1 vs GLUT5），進一步提升碳水化合物氧化速率（可達 ~90 g/hr）
 
