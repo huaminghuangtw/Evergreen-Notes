@@ -1,6 +1,6 @@
 ---
 title: Money
-modified: 2026-12-11
+modified: 2026-12-12
 ---
 
 > “Money poisons you when you’ve got it, and starves you when you haven’t.” — D. H. Lawrence
@@ -161,6 +161,7 @@ Reasonable Rational
 > “Frugality is enjoying the virtue of getting good value for every minute of your life energy and from everything you have the use of.” — Vicki Robin, [Your Money or Your Life](https://www.goodreads.com/work/quotes/1509321)
 
 * 我發現，把錢花在那些很快就消失/一下子就消耗掉/轉瞬即逝的東西上，會讓自己有種受騙的感覺。
+* Needs (需要) vs Wants (想要)
 * [Consider spending money as a failure of imagination; a failure to solve problems by smarter means.](https://www.getrichslowly.org/early-retirement-extreme/)
 * [Your need for money is inversely related to your level of skill. Money buys convenience but more importantly, it compensates for lack of skill.](https://earlyretirementextreme.com/why-so-few-succeed.html)
 * [Money can buy happiness, but in an indirect way.](https://huam.ing/morgan-housel-understand-and-apply-the-psychology-of-money-to-gain-greater-happiness) It’s not money itself that makes you happier. It’s the thing acquired by money that actually makes you happy.
