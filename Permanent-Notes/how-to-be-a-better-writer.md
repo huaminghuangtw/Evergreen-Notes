@@ -1,6 +1,6 @@
 ---
 title: How to be a better writer
-modified: 2026-12-05
+modified: 2026-12-12
 ---
 
 > “Either write something worth reading or do something worth writing.” — Benjamin Franklin
@@ -167,7 +167,7 @@ modified: 2026-12-05
 	* Your posts should always be part of a larger idea you’re trying to work toward with your writing.
 	* If something was incessantly on your mind, it was probably a good post topic.
 	* Be the product of the ideas you write, not the salesman of the ideas you write.
-* Write with the reader in mind (You → Me → You). The best authors respect the reader’s time.
+* Write with the reader in mind (You → Me → You). [The best authors respect the reader’s time.](https://nav.al/density)
 
 	> [“The most important article you write is the second article.” — Ben Thompson](https://youtu.be/igh0JeaUHzo)
 
