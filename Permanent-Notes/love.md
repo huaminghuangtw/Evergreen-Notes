@@ -1,6 +1,6 @@
 ---
 title: Love
-modified: 2026-10-23
+modified: 2026-12-12
 ---
 
 > “Love is the absence of judgment.” — Dalai Lama
@@ -47,6 +47,9 @@ modified: 2026-10-23
 
 > 這世界上最不缺的就是，隨處可見的漂亮妞，隨處可見的有錢人和隨處泛濫的愛情。卻唯獨缺少了愛情裡，本不該缺失的那份責任感、安全感還有忠誠。一個人有多好，一點都不重要，一個人對你有多好，才重要。在這個放蕩不羈又充滿誘惑的世界裡，如果有一個人能給你安全感和忠誠，為你承擔那份責任，那他—定比這個世界更迷人。
 > — 楊絳
+
+> 婚姻不幸福，不是因為缺乏愛，而是因為缺乏友誼。
+> — 尼采
 
 > “The most important aspect of love is not in giving or the receiving: it’s in the being.” — Ram Dass
 
