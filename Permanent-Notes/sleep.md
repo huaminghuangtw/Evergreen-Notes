@@ -1,9 +1,16 @@
 ---
 title: Sleep
-modified: 2026-12-04
+modified: 2026-12-15
 ---
 
 > “Sleep is a kindness you give your future self.” — Matthew Walker
+
+---
+
+Taking **magnesium** (200–400 mg) and **L-theanine** (100–400 mg) together 30–60 minutes before bedtime.
+
+> [!note] Synergistic Effects
+> Magnesium relaxes the muscles (放鬆身體肌肉), while L-theanine calms the mind (緩解緊張情緒)_, addressing both physiological and psychological barriers to sleep.
 
 ---
 
