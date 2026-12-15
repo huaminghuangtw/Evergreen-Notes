@@ -1,15 +1,17 @@
 ---
 title: Negative Thoughts & Emotions
-modified: 2026-10-29
+modified: 2026-12-15
 ---
 
-> “You cannot prevent the birds of sorrow from flying over your head, but you can prevent them from building nests in your hair.” — Chinese Proverb
+> ⭐️ “You cannot prevent the birds of sorrow from flying over your head, but you can prevent them from building nests in your hair.” — Chinese Proverb
 
 > “If everything around you seems dark, look again, you may be the light.” — Rumi
 
-> “When everything seems to be going against you, remember that the airplane takes off against the wind, not with it.” — Henry Ford
+> “If you want to fly, you have to give up everything that weighs you down.” — Toni Morrison
 
-> “Kites rise highest against the wind - not with it.” — Winston Churchill [^1]
+> ⭐️ “When everything seems to be going against you, remember that the airplane takes off against the wind, not with it.” — Henry Ford
+
+> ⭐️ “Kites rise highest against the wind - not with it.” — Winston Churchill [^1]
 
 > “When you notice that you’re having negative thoughts about how all of this is going to pan out, you need to remind yourself that you are not a very good fortune teller.” — Donna W. Hill
 
