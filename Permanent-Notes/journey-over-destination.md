@@ -1,6 +1,6 @@
 ---
 title: Journey over destination
-modified: 2026-12-11
+modified: 2026-12-15
 ---
 
 > “To travel is to be alive, but to get somewhere is to be dead.” — Alan Watts
@@ -64,6 +64,8 @@ Focus on the [happiness](happiness.md) of pursuit, not the pursuit of happiness.
 * Becoming is better than being.
 * Having things isn’t fun. Getting things is fun.
 * The pleasure of anticipation is often greater than the pleasure of acquisition. [^2]
+	* **牆上的畫**：一幅都不買，我就能靠想像力每天換一幅畫；但只要買了一幅掛上牆，就再也沒有別幅了。
+	* **購物車**：放著還沒買時最心動；按下結帳的那一刻，快樂就結束了。
 * The happiness is not in the _having_, but in the _becoming_.
 * 好萊塢演員 [Will Smith](https://www.google.com/search?q=Will+Smith) 在回憶錄《[Will](https://www.goodreads.com/en/book/show/58375739-will)》裡寫道：
 
