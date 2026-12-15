@@ -1,6 +1,6 @@
 ---
 title: Fear
-modified: 2026-12-05
+modified: 2026-12-15
 ---
 
 > “The only thing we have to fear is fear itself.” — Franklin D. Roosevelt
@@ -44,6 +44,8 @@ If you want something, do it. If you want something, but you’re scared, do it 
 F.E.A.R. = False Expectations Appearing Real
 
 > Fear is just false evidence appearing real.
+
+Fear is learned. Think of the newborn baby.
 
 ---
 
