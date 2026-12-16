@@ -1,6 +1,6 @@
 ---
 title: Sleep
-modified: 2026-12-15
+modified: 2026-12-16
 ---
 
 > “Sleep is a kindness you give your future self.” — Matthew Walker
@@ -124,6 +124,8 @@ What are the best practices for managing rumination and negative racing thoughts
 
 Mental Walk: If you have trouble falling asleep, take a “mental walk” and visualize walking a familiar route.
 
+---
+
 Why do I wake up in the middle of the night, no matter what time I go to sleep?
 
 * Checking the time when you wake up at night can train your brain to continue waking at that time. This is a form of **learning** whereby checking the clock strengthens the memory association with that specific time.
@@ -135,9 +137,21 @@ Why do I wake up in the middle of the night, no matter what time I go to sleep?
 
 ---
 
+# The Eye Movement Trick To Fall Back To Sleep（半夜醒來想重新入睡的眼球動作）
+
+> 這個眼球技巧和**哄小 Baby 睡覺**是同一個道理：哄寶寶時，我們會**輕搖、拍背**，讓寶寶放鬆、有安全感；而大人則可以透過規律的動作來哄自己入睡，像是**眼球運動、長吐氣**，告訴身體「現在很安全，放心睡吧！」
+
+1. **上下左右轉一轉：** 閉上眼，往左看、往右看、往上看、往下看。
+2. **順逆時針各畫一圈：** 緩慢畫圓，逆時針、順時針各一次、順時針一次。
+3. **看向鼻尖並長吐氣：** 眼球往中間鼻尖看（微鬥雞眼的感覺），同時把氣慢慢吐乾淨。整組動作可重複 2 至 3 次。
+
+Source: [Andrew Huberman: The Real Reason You Can’t Get Deep Sleep & Wake Up Exhausted](https://youtu.be/MGxcosNuC8k?t=3524)
+
+---
+
 # Can we “bank” sleep or catch up on lost sleep?
 
-No — sleep is not a bank account. You cannot run a “debt” during the week and settle it on the weekend; there is no credit system for sleep. The body **recoups only ~25% of the lost hours**, so if you routinely sleep less than the recommended 7–8 hours a night, you will always be running a sleep debt — one that is predictive of ill health outcomes and early mortality.
+No — sleep is not a bank account. You cannot run a “debt” during the week and settle it on the weekend; there is no credit system for sleep. The body **recoups only ~25% of the lost hours**, so if you routinely sleep less than the recommended 7–8 hours a night, you will always be running a sleep debt — one that is predictive of ill health outcomes and early mortality. [^1]
 
 That debt behaves like a bad loan in two ways:
 
@@ -153,7 +167,7 @@ Reframing: 把睡覺當作是…
 
 Best Vacation: Sleep one more hour for 7 days in a row, then you will get an extra night of sleep at the end of last day.
 
-If you’ve experienced a poor night’s sleep, your impulse may be to sleep in, drink a much-needed cup of coffee as you roll out of bed, and push your morning workout until the evening when you’re feeling up for it. But the best way to recover from a poor night’s sleep is to make sure it doesn’t affect your next night’s sleep. **Get up at the same time as usual.** Sleeping more than 1 hour past your usual wakeup time can shift your circadian clock later (called phase delay), making it harder to fall asleep that night. [^1]
+If you’ve experienced a poor night’s sleep, your impulse may be to sleep in, drink a much-needed cup of coffee as you roll out of bed, and push your morning workout until the evening when you’re feeling up for it. But the best way to recover from a poor night’s sleep is to make sure it doesn’t affect your next night’s sleep. **Get up at the same time as usual.** Sleeping more than 1 hour past your usual wakeup time can shift your circadian clock later (called phase delay), making it harder to fall asleep that night. [^2]
 
 ---
 
@@ -175,7 +189,7 @@ sleep arousals (brief awakenings during the night)
 
 ---
 
- 🛌 [Bryan Johnson’s Twitter thread on sleep](https://x.com/bryan_johnson/status/1824078073018581129) [^2]
+ 🛌 [Bryan Johnson’s Twitter thread on sleep](https://x.com/bryan_johnson/status/1824078073018581129) [^3]
 
 1. **Reframe Your Identity:** You are a professional sleeper. Make sleep your #1 priority. Nothing influences your conscious and unconscious existence more. Plan your day around sleep. It’s the most important appointment in your calendar. Sleep will make you a top performer.
 2. **Create a 30–60 minute Wind-Down Routine**: Set a specific time each evening to start winding down, for example: reading, taking a warm bath, breathing exercises, soothing music. Focus on transitioning your work and worry brain to sleep mode.
@@ -190,7 +204,11 @@ sleep arousals (brief awakenings during the night)
 
 ---
 
-犧牲睡眠所換來的成果是即時、看得見的，但犧牲睡眠所付出的代價卻是延遲、看不見的。睡眠不足最大的問題，就是造成更多的睡眠不足。
+犧牲睡眠所換來的成果是即時、看得見的，但犧牲睡眠所付出的代價卻是延遲、看不見的。為了多賺幾個小時而熬夜，結果隔天整天昏昏沉沉／頭暈腦脹，實在划不來、得不償失。
+
+* 熬夜看似延長了一天，實際上只是在透支明天。
+* 熬夜不是把一天變長，而是把明天變得更難熬。
+* 熬夜是向身體借高利貸。當下看似賺到了時間，隔天卻得連本帶利還回去，甚至加倍償還。
 
 ---
 
@@ -200,5 +218,6 @@ sleep arousals (brief awakenings during the night)
 
 [Jet Leg](jet-lag.md)
 
-[^1]: When done correctly, your body’s natural circadian rhythms should cause you to feel sleepy at the same time every day.
-[^2]: See also: [How I FIXED My Terrible Sleep](https://youtu.be/Wk9p3dhMYdk)
+[^1]: 睡眠不足最大的問題，就是造成更多的睡眠不足。
+[^2]: When done correctly, your body’s natural circadian rhythms should cause you to feel sleepy at the same time every day.
+[^3]: See also: [How I FIXED My Terrible Sleep](https://youtu.be/Wk9p3dhMYdk)
