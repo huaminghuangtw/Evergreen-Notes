@@ -1,6 +1,6 @@
 ---
 title: Sleep
-modified: 2026-12-16
+modified: 2026-12-17
 ---
 
 > “Sleep is a kindness you give your future self.” — Matthew Walker
@@ -209,6 +209,10 @@ sleep arousals (brief awakenings during the night)
 * 熬夜看似延長了一天，實際上只是在透支明天。
 * 熬夜不是把一天變長，而是把明天變得更難熬。
 * 熬夜是向身體借高利貸。當下看似賺到了時間，隔天卻得連本帶利還回去，甚至加倍償還。
+
+---
+
+![](https://media.huam.ing/image/f03c3270b93a72990168ca00c1b2a6eb.webp)
 
 ---
 
