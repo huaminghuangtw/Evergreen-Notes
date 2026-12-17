@@ -1,6 +1,6 @@
 ---
 title: Persuation & Negotiation
-modified: 2026-09-03
+modified: 2026-12-17
 ---
 
 Principled Negotiation = Interest-Based Negotiation = Win-Win Negotiation
@@ -19,13 +19,13 @@ Opinions are earned—not owed. Everyone has to agree with you LATER. [^1]
 
 ---
 
-The Art of Negotiation: Letting the Other Side Go First
+The Art of Negotiation: Letting the other side go first
 
 ---
 
 # Naval Ravikant
 
-1. Listen
+1. [Listen](active-listening.md)
 2. Absorb
 3. [Ask good questions](how-to-ask-good-and-right-questions.md)
 
@@ -53,6 +53,18 @@ The Art of Negotiation: Letting the Other Side Go First
 ---
 
 最高明的說服，不是讓別人接受你的觀點，而是讓他以為「這主意是我自己想到的」。
+
+---
+
+# Robert Cialdini’s 7 principles of persuasion
+
+1. **Reciprocity:** Give something genuinely useful, personal, and unexpected before making your ask (e.g., a template, audit, or insight).
+2. **Scarcity:** State only real stock limits, deadlines, or what is actually lost by waiting—never fake countdowns or fabricated shortages.
+3. **Authority:** Show verifiable credentials or results inside your actual domain, ideally backed by a third-party introduction or methodology link.
+4. **Commitment & Consistency:** Start with a small, active, voluntary step (ideally spoken or written, never pre-checked), and keep exits as easy as entry.
+5. **Liking:** Lead with genuine similarity, real team/founder context, honest praise, and shared goals rather than forced relatability.
+6. **Social Proof:** Highlight accurate numbers and stories from comparable peers (named role, context, and outcome) near key decisions.
+7. **Unity:** Anchor on shared identity—family, profession, community, or co-created goals—using plain, inclusive language.
 
 [^1]: “_Everyone nodded, nobody agreed.” — Ian McEwan_
 [^2]: 反問的問題要與原問題緊密相關！
