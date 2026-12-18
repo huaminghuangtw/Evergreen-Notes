@@ -1,6 +1,6 @@
 ---
 title: Frameworks to structure your day
-modified: 2026-12-03
+modified: 2026-12-18
 ---
 
 > [Live life by design, not default.](https://fs.blog/david-foster-wallace-this-is-water/) [^1] Make each day your masterpiece. How you spend your days is how you spend your life.
@@ -78,6 +78,19 @@ modified: 2026-12-03
 				* Service
 				* Smile
 * Daily dose of _sweat_, _sunlight_ and _silence_ (or _solitude_ or _stillness_) will solve 99% of your (mental) problems.
+* 3Cs by [Jacky Wang](https://www.instagram.com/p/DdglxaeTSL5/)
+	* 早上 5 to 9 → Center（以自己為中心）
+
+		> 屬於自己的時間，用來建立好習慣、學習新事物
+
+	* 白天 9 to 5 → Contribution（貢獻）
+
+		> 一般的上班時間，思考怎麼透過工作、創業，對這個世界產生正面價值
+
+	* 晚上 5 to 9 → Connection（連結）
+
+		> 跟家人、朋友、小孩或自己，好好連結、給予更多的愛，創造回憶
+
 * The 4 Quarters Rule [^3]
 	* Reframe each day as 4 quarters:
 		* **Quarter 1 (Morning)**
