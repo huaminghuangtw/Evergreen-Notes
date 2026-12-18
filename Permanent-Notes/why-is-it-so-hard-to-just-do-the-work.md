@@ -1,6 +1,6 @@
 ---
 title: Why is it so hard to just do the work?
-modified: 2026-10-05
+modified: 2026-12-18
 ---
 
 > “The work you do while you procrastinate is probably the work you should be doing for the rest of your life.” — Jessica Hische
@@ -58,7 +58,7 @@ Reducing sludge — [simplifying](simple-is-beautiful.md) your environment, [aut
 
 # [“Accept the initial agitation.” by Andrew Huberman](https://youtu.be/SwQhKFMxmDY)
 
-Andrew Huberman offers why starting feels so hard. When we attempt to engage in focused work, the brain releases **norepinephrine** and **adrenaline** — the same chemicals involved in the stress response. This creates a feeling of agitation, discomfort, and mental chaos. Most people interpret this feeling as a sign that they’re not ready, not capable, or not in the right mood — and they stop.
+Andrew Huberman offers why starting feels so hard. When we attempt to engage in focused work, the brain releases **norepinephrine** and **adrenaline** — the same chemicals involved in the stress response. This creates a feeling of agitation, irritation, and frustrations. Most people interpret this feeling as a sign that they’re not ready, not capable, or not in the right mood — and they stop.
 
 But Huberman reframes this entirely: _The agitation is not a barrier to focus. It is the gateway to focus._
 
