@@ -1,6 +1,6 @@
 ---
 title: Minimalism
-modified: 2026-11-12
+modified: 2026-12-18
 ---
 
 > “It is not a daily increase, but a daily decrease. Hack away at the inessentials.” — Bruce Lee
@@ -16,6 +16,10 @@ modified: 2026-11-12
 > [“I make spaces that are calm rather than confrontational. I seek a certain kind of logic that allows you to move in space and perceive it as beautiful and rational. Clarity is a worthwhile quality.” — Annabelle Selldorf](http://brainyquote.com/quotes/annabelle_selldorf_556361)
 
 > “Have nothing in your houses that you do not know to be useful or believe to be beautiful.” — William Morris
+
+---
+
+![](https://media.huam.ing/image/92a62425e5d6c3a9ab30afcaa770dcbb.webp)
 
 ---
 
