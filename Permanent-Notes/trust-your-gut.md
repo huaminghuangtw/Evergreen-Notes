@@ -1,6 +1,6 @@
 ---
 title: Trust your gut
-modified: 2026-09-22
+modified: 2026-12-18
 ---
 
 > “Intuition is the whisper of the soul.” — Jidda Krishnamurti
@@ -14,6 +14,10 @@ modified: 2026-09-22
 > “The more knowledge you have, the more you’re free to rely on your instincts.” — Arnold Schwarzenegger
 
 > [“Following your convictions means you must be willing to face criticism from those who lack the same courage to do what is right. It’s called the road less traveled.” — Donald Trump](http://goodreads.com/quotes/9708906-following-your-convictions-means-you-must-be-willing-to-face)
+
+---
+
+“It just doesn’t feel right for me.”
 
 ---
 
