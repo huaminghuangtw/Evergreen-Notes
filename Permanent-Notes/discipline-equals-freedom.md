@@ -1,6 +1,6 @@
 ---
 title: Discipline equals freedom
-modified: 2026-11-01
+modified: 2026-12-18
 ---
 
 > [“Discipline is doing what you hate to do, but nonetheless doing it like you love it.” — Mike Tyson](https://x.com/MikeTyson/status/1051925919710027777)
@@ -10,6 +10,10 @@ modified: 2026-11-01
 > “Only the disciplined ones in life are free. If you are undisciplined, you are a slave to your moods and your passions.” — Eliud Kipchoge
 
 > “A vital part of the happiness formula is self-discipline. Whoever conquers himself knows deep happiness that fills the heart with joy.” — Norman Vincent Peale
+
+---
+
+The curse of discipline is that every day looks the same. The curse of indiscipline is that every year looks the same.
 
 ---
 
