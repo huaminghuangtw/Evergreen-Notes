@@ -1,6 +1,6 @@
 ---
 title: How to prepare for a marathon
-modified: 2026-12-05
+modified: 2026-12-18
 ---
 
 > [“The work is behind the scene. Competition is the easy part.” — Usain Bolt](https://youtu.be/LEIxpcYukqc?t=113s) [^1]
@@ -224,8 +224,8 @@ A rising heart rate means you need more easy miles. Easy runs build aerobic fitn
 	* The payoff: Runners who execute a negative split race pass people in the final miles. They don’t get passed. That sensation — moving through a field of people who went out too fast — is one of the best feelings in marathon running.
 * 賽前三天開始做肝醣超補，要吃到體重公斤數的「八倍」公克數。
 	* 白飯、壽司、義大利麵、香蕉、吐司、地瓜、馬鈴薯、運動飲料
-	* 暫時減少：
-		* 高纖維 の 燕麥、糙米、全穀物、大量蔬菜、豆類
+	* 暫時減少蔬菜與肉類比例，降低腸胃消化負擔：
+		* 高纖維 の 燕麥、糙米、全穀物、蔬菜、豆類
 		* 高油脂 の 堅果、花生醬
 
 ---
