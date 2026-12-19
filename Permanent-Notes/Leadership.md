@@ -1,6 +1,6 @@
 ---
 title: Leadership
-modified: 2026-11-13
+modified: 2026-12-19
 ---
 
 > “To lead people, walk beside them.” — Lao Tzu
@@ -33,6 +33,8 @@ modified: 2026-11-13
 > —《道德經》第十七章
 >
 > The best leader is one whose existence is barely known by the people. Next is one who is loved and praised. Next is one who is feared. Next is one who is despised. — Lao Tzu
+
+> [“Leadership is solving problems. The day soldiers stop bringing you their problems is the day you have stopped leading them. They have either lost confidence that you can help or concluded you do not care. Either case is a failure of leadership.” — Colin Powell](http://brainyquote.com/quotes/colin_powell_138124)
 
 ---
 
