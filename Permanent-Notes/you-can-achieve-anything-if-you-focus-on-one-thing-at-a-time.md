@@ -1,9 +1,11 @@
 ---
 title: You can achieve anything if you focus on one thing at a time
-modified: 2026-10-08
+modified: 2026-12-19
 ---
 
 > If you chase two rabbits, you catch none.
+
+> “To do two things at once is to do neither.” — Publilius Syrus
 
 > “Concentrate all your thoughts upon the work at hand. The sun’s rays do not burn until brought to a focus.” — Alexander Graham Bell
 
