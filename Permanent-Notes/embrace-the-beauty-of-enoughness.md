@@ -1,6 +1,6 @@
 ---
 title: Embrace the beauty of enoughness
-modified: 2026-10-20
+modified: 2026-12-19
 ---
 
 > 真正的窮，不是沒有錢，而是沒有能力去付出。相對的，富裕是什麼？不是誰擁有得多，而是誰需要的少。
@@ -246,6 +246,10 @@ Don’t let the pursuit of more stop you from enjoying what you already have. Do
 	　但人生的藝術在於：
 
 	　知道什麼時候可以卸下妝容、回到真實的自己。
+
+---
+
+[學習說「夠了」](https://wiwi.blog/blog/learning-to-say-enough)
 
 ---
 
