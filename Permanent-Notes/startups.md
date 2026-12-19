@@ -1,9 +1,11 @@
 ---
 title: Startups
-modified: 2026-11-12
+modified: 2026-12-19
 ---
 
 * First step: attract great people
+
+	> _“The team you build, is the company you build_, not the plan you make.” — Vinod Khosla
 
 	> “The bigger the dream, the more important the team.” — Robin Sharma
 
@@ -11,6 +13,7 @@ modified: 2026-11-12
 
 	> “A players hire A players, and B players hire C players.” — Steve Jobs
 
+	* You’ll never be able to hire anybody better than you.
 	* Do not hire before the system/playbook is created, in the hope that this hire will drive revenue
 		* “~~That hire is necessary because we want to create a new thing.~~”
 		* 別為了拓展事業雇人，而是雇人幫你買回時間。
@@ -22,16 +25,30 @@ modified: 2026-11-12
 		* As soon as you add a 13th person to the team, suddenly everything breaks, because 12 people can fit around the same table, and 12 people can all basically be managed by the same general manager
 		* As soon as you get to 13, now all of a sudden you need to split up into different teams. You need managers to manage those teams. This causes communication overhead.
 		* Desert Territory: your company is too big to be small and too small to be big in between 12 people and 40 people
+	* [Find undiscovered talent before everyone else](https://youtu.be/S8x978NnZSI?t=896s)
+	* [The best people are never on the market](https://www.joelonsoftware.com/2006/09/06/finding-great-developers-2/)
+
+		> Instead of thinking as recruiting as a “gather resumes, filter resumes” procedure, you’re going to have to think of it as a “track down the winners and make them talk to you” procedure.
+
 	* [Smaller teams are better](https://nat.org/#:~:text=Smaller%20teams%20are%20better)
 
 		> [“Small is not a stepping stone. Small is not less than. It’s greater than. It’s faster than. It’s better than.” — Jason Fried](https://x.com/jasonfried/status/1656717766374875137)
 
 		* Force clarity and durable simplicity.
 		* Faster decisions, fewer meetings, more fun
+		* [It just takes a small group of people to create something great](https://youtu.be/S8x978NnZSI?t=619s)
 		* No need to chop up work for political reasons
 		* No room for mediocre people (can pay more, too!)
+			* [Curate People. Geniuses Only.](https://youtu.be/S8x978NnZSI)
+				* The only way to attract geniuses is to build a company only for geniuses.
+				* Great people have taste in other people. The best only want to work with the best.
 		* Large-scale engineering projects are more soluble in IQ than they appear
 		* [Brooks’s law](https://www.google.com/search?q=Brooks’s+law): adding manpower to a late software project makes it later
+* Personal traits
+	* highly-intelligent
+	* self-motivated/driven [^1]
+	* low-ego
+	* integrity
 * Many tech companies are 2-10x overstaffed
 	* Criteria for hiring someone: energy > expertise > money (salary)
 		* Hard skills get you hired. Soft skills get you promoted.
@@ -77,6 +94,7 @@ modified: 2026-11-12
 	* Group DM / Channel Messages > Direct DM
 		1. Better transparency (everyone is on the same page)
 		2. Avoid repetitive information
+	* Limit the usage of Slack in early stages. Keep emails only. This helps to reduce cognitive loads of the team (less channels to check).
 * The quality of your business is directly proportional to the quality of the people you hire which is directly proportional to your character and your ability to cast a clear vision and how they fit in it (not how they help you accomplish yours)
 	* **Taleb’s Surgeon** - If presented with two equal candidates for a role, pick the one with the least amount of charisma. The uncharismatic one has got there despite their lack of charisma. The charismatic one has got there with the aid of their charisma.
 * Your employees will care the things you care about as much as you care about them.
@@ -169,7 +187,7 @@ modified: 2026-11-12
 	* Schedule “office hours” for your team. Carve out “focus time” for your team.
 	* During meetings, always take notes. And action points. Make meetings as short as possible and have an agenda in mind!
 	* Whoever is latest to the meeting pays for the coffee, food, drinks.
-	* Walking [^1]/Standing Meetings instead of Sitting Meetings
+	* Walking [^2]/Standing Meetings instead of Sitting Meetings
 	* Schedule all meetings and calls in one day. Group related meetings together on specific days or in designated time blocks.
 	* Asynchronous meeting with pre-recorded video using tools like Loom
 	* Friday Forum: celebrate wins of the week
@@ -213,4 +231,5 @@ modified: 2026-11-12
 
 [Stripe Atlas](https://stripe.com/en-de/atlas) | Incorporate your start-up in Delaware: C corp or LLC
 
-[^1]: 面對面 → 肩並肩
+[^1]: People who are self-motivated don’t need to be managed.
+[^2]: 面對面 → 肩並肩
