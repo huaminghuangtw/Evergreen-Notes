@@ -1,6 +1,6 @@
 ---
 title: Relationships
-modified: 2026-12-17
+modified: 2026-12-18
 ---
 
 > “The longer I live, the more deeply I learn that love — whether we call it friendship or family or romance — is the work of mirroring and magnifying each other’s light.” — James Baldwin
@@ -18,6 +18,10 @@ modified: 2026-12-17
 ---
 
 Time doesn’t heal anything when it comes to relationships.
+
+---
+
+Hatred is too strong an emotion to waste on someone you don’t like.
 
 ---
 
