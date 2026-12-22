@@ -1,6 +1,6 @@
 ---
 title: Why we exist
-modified: 2026-12-05
+modified: 2026-12-22
 ---
 
 > [“The purpose of life is to discover your gift. The work of life is to develop it. The meaning of life is to give your gift away.” — David Viscott](https://www.goodreads.com/quotes/7407260-the-purpose-of-life-is-to-discover-your-gift-the)
@@ -132,6 +132,8 @@ We make a living by what we get, but we make a life by what we give.
 # [Missions are infinite. Goals are finite.](https://www.sahilbloom.com/newsletter/the-life-changing-power-of-missions)
 
 > “Some goals are not meant to be reached, they give you a direction to strive towards.” — Bruce Lee
+
+> [“Acting in line with your heart’s deepest desires brings a sense of fulfillment and vitality that no material wealth is able to match.” — Steven C. Hayes](https://stevenchayes.com/how-to-find-your-life-purpose/)
 
 * You _never reach_ a Mission, you _live out_ a Mission.
 * Missions are life [journey](journey-over-destination.md), [with no specific ends](the-game-of-life.md).
