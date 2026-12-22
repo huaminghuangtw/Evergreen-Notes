@@ -1,6 +1,6 @@
 ---
 title: Burnout
-modified: 2026-08-17
+modified: 2026-12-22
 ---
 
 = 過勞
@@ -36,7 +36,7 @@ According to the [World Health Organization (WHO)](https://www.who.int/news/item
 
 ---
 
-There’s a difference between being _tired_ and being _empty_. Tiredness can be solved with rest, but emptiness whispers of a missing _purpose_. Am I just low on sleep or am I low on meaning? Maybe it’s time to stop reaching for coffee—and start looking _inward_.
+There’s a difference between being _tired_ and being _empty_. Tiredness can be solved with rest, but emptiness (空虛感) whispers of a missing _purpose_. Am I just low on sleep or am I low on meaning? Maybe it’s time to stop reaching for coffee—and start looking _inward_.
 
 ---
 
