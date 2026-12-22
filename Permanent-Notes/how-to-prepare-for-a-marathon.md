@@ -1,6 +1,6 @@
 ---
 title: How to prepare for a marathon
-modified: 2026-12-18
+modified: 2026-12-22
 ---
 
 > [“The work is behind the scene. Competition is the easy part.” — Usain Bolt](https://youtu.be/LEIxpcYukqc?t=113s) [^1]
@@ -65,11 +65,11 @@ A rising heart rate means you need more easy miles. Easy runs build aerobic fitn
 
 **Note that long run and easy run share a similar heart rate zone.**
 
-|Run Type|Duration|Heart Rate|Primary Purpose|
-|---|---|---|---|
-|Recovery Run|20–45 min|<65% max HR|Flush fatigue, accelerate repair|
-|Easy Run|45–75 min|65–75% max HR|Build aerobic base, accumulate mileage|
-|Long Run|75–180 min|65–75% max HR|Build endurance, glycogen efficiency, mental toughness|
+| Run Type           | Duration   | Heart Rate    | Primary Purpose                                        |
+| ------------------ | ---------- | ------------- | ------------------------------------------------------ |
+| Recovery Run (超慢跑) | 20–45 min  | <65% max HR   | Flush fatigue, accelerate repair                       |
+| Easy Run (慢跑)      | 45–75 min  | 65–75% max HR | Build aerobic base, accumulate mileage                 |
+| Long Run           | 75–180 min | 65–75% max HR | Build endurance, glycogen efficiency, mental toughness |
 
 ---
 
