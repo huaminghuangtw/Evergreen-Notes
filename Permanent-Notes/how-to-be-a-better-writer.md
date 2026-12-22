@@ -1,6 +1,6 @@
 ---
 title: How to be a better writer
-modified: 2026-12-12
+modified: 2026-12-22
 ---
 
 > “Either write something worth reading or do something worth writing.” — Benjamin Franklin
@@ -287,7 +287,7 @@ modified: 2026-12-12
 		5. Hate how messy these thoughts have become.
 		6. Reduce them to a tiny outline of the key points.
 		7. Post the outline. Trash the rest.
-* Write the way you talk. WRITE as you TALK/SPEAK (with authenticity).
+* 口語化語言：Write the way you talk. WRITE as you TALK/SPEAK (with authenticity).
 
 	> “Fill your paper with the breathings of your heart.” — William Wordsworth
 
@@ -295,6 +295,9 @@ modified: 2026-12-12
 
 	> “Putting my book down should be the hardest thing my reader has to do that day. Authorship is a merciless business!” — Rachel Aaron, [2,000 to 10,000: How to Write Faster, Write Better, and Write More of What You Love](https://www.goodreads.com/work/quotes/21879311)
 
+	* Role models
+		* [Paul Graham](https://www.paulgraham.com/)
+		* [Joel Spolsky](https://www.joelonsoftware.com/)
 	* Make invisible visible.
 	* People like people. They want to see your emotion, your personality and be involved in a conversation.
 	* Share your own perspective and stories, even if it’s scary to. Be happy to be vulnerable.
