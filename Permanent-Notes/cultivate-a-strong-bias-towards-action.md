@@ -1,6 +1,6 @@
 ---
 title: Cultivate a strong bias towards action
-modified: 2026-12-12
+modified: 2026-12-23
 ---
 
 > “To be is to do.” — Immanuel Kant
@@ -115,7 +115,7 @@ When people talk about traveling to the past, they worry about radically changin
 
 ---
 
-Remember: [The world is run by people no smarter than you.](https://www.swyx.io/no-smarter) Talent and intelligence are abundant. [Courage](courage-is-knowing-what-not-to-fear.md) is not. The most successful people aren’t the smartest. They’re the ones who had the courage to _act_. They’re the ones who [stayed curious](stay-curious.md) long enough for compounding to kick in. [They aren’t more talented than you.](https://x.com/SahilBloom/status/1925539032261624157) They just took action when you didn’t.
+Remember: [The world is run by people no smarter than you.](https://www.swyx.io/no-smarter) [^6] Talent and intelligence are abundant. [Courage](courage-is-knowing-what-not-to-fear.md) is not. The most successful people aren’t the smartest. They’re the ones who had the courage to _act_. They’re the ones who [stayed curious](stay-curious.md) long enough for compounding to kick in. [They aren’t more talented than you.](https://x.com/SahilBloom/status/1925539032261624157) They just took action when you didn’t.
 
 ---
 
@@ -224,3 +224,4 @@ There is no later, because later you’ll be [dead](death.md).
 [^3]: _“The professional learns to recognize envy-driven criticism and to take it for what it is: the supreme compliment. The critic hates most that which he would have done himself if he had had the guts.” — Steven Pressfield, [The War of Art](https://www.goodreads.com/work/quotes/722104)_
 [^4]: _“The artist cannot look to others to validate his efforts or his calling. If you don’t believe me, ask Van Gogh, who produced masterpiece after masterpiece and never found a buyer in his whole life.” — Steven Pressfield, [The War of Art](https://www.goodreads.com/work/quotes/722104)_
 [^5]: 比喻要求標準高，而實行能力低。
+[^6]: [Steve Jobs Secrets of Life](https://youtu.be/kYfNvmF0Bqw)
