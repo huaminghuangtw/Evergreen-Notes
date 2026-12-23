@@ -1,6 +1,6 @@
 ---
 title: Why we exist
-modified: 2026-12-22
+modified: 2026-12-23
 ---
 
 > [“The purpose of life is to discover your gift. The work of life is to develop it. The meaning of life is to give your gift away.” — David Viscott](https://www.goodreads.com/quotes/7407260-the-purpose-of-life-is-to-discover-your-gift-the)
@@ -76,6 +76,10 @@ plan de vida
 ---
 
 > “The most terrifying fact about the universe is not that it is hostile but that it is indifferent, but if we can come to terms with this indifference, then our existence as a species can have genuine meaning. <mark>However vast the darkness, we must supply our own light.</mark>” — Stanley Kubrick
+
+> [“Life itself is meaningless. Life is an opportunity to create meaning. Your life is a single-player game.” — Naval Ravikant](https://youtu.be/sctMPouTWiQ)
+
+> [“There is no meaning in life. Life is just life. It has no inherit meaning at all. You just project it with whatever meaning that suits you. But the most important thing is **remembering to remove whatever meaning is holding you back**. Because they say humans are 75% of water, but I think humans are also 99% unused potential. And most of us, the thing holding you back from where you are to where you want to be is always in your head. And it’s usually because you put ‘meaning’ on something that isn’t there. So **if you learn that life has no meaning, you will do whatever you want.**” — Derek Sivers](https://youtu.be/6aTaoGWjMvI?t=17m59)
 
 Playboy: If life is so purposeless, do you feel that it’s worth living?
 
