@@ -1,6 +1,6 @@
 ---
 title: When in doubt, zoom out
-modified: 2026-12-05
+modified: 2026-12-23
 ---
 
 退一步海闊天空。
@@ -38,6 +38,8 @@ A practical heuristic: before reacting emotionally to any situation, try the **1
 This is why astronauts consistently report the [Overview Effect](https://en.wikipedia.org/wiki/Overview_effect) — a profound cognitive shift experienced when viewing Earth from orbit, where borders dissolve, conflicts seem trivial, and the planet appears as a single, fragile system.
 
 If you think you have it tough, look around.
+
+[See the International Space Station’s amazing cupola view of Earth](https://youtu.be/fZ4aD6_YJSs)
 
 ---
 
