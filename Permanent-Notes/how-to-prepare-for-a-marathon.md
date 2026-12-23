@@ -1,6 +1,6 @@
 ---
 title: How to prepare for a marathon
-modified: 2026-12-22
+modified: 2026-12-23
 ---
 
 > [“The work is behind the scene. Competition is the easy part.” — Usain Bolt](https://youtu.be/LEIxpcYukqc?t=113s) [^1]
@@ -149,6 +149,18 @@ A rising heart rate means you need more easy miles. Easy runs build aerobic fitn
 		* In short: interval training is about mental discipline and control, while fartlek running is about body awareness and responsiveness. Both approaches develop different aspects of the runner’s mind-body connection.
 * [亞索 800（Yasso 800s）](https://www.google.com/search?q=Yasso+800) 是一種經典的馬拉松訓練與預測方法，由 Bart Yasso 發明。核心內容是進行 10 趟 800 公尺的快速間歇跑，休息時間與快跑時間相同（例如：800m 跑 3 分 30 秒，休息 3 分 30 秒）。其理論認為，若能順利完成 10 趟，800 公尺的時間（分：秒）便對應馬拉松的完賽時間（時：分），如 3 分 30 秒對應 3 小時 30 分的潛力。
 	* 前 50 公尺刻意放慢，後 200 公尺加速。
+
+---
+
+Olympian Alexi Pappas learned something crucial from her coach Ian Dobson before the 2016 Rio Olympics: when you’re chasing a big goal, you’re supposed to feel good about one-third of the time, okay one-third of the time, and crappy one-third of the time.
+
+During peak week, feeling like garbage on some days isn’t just normal, it’s required.
+
+The good days build your confidence.
+
+The okay days form the foundation of consistency.
+
+The crappy days build the patience and mental resilience you’ll need when your quads are screaming at mile 23.
 
 ---
 
