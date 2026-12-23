@@ -1,6 +1,6 @@
 ---
 title: How to live a life
-modified: 2026-10-23
+modified: 2026-12-23
 ---
 
 > [“The goal of life is to be excited to go to work and excited to go home.” — Josh Kushner](https://x.com/JoshuaKushner/status/1944388157828718893)
@@ -119,6 +119,8 @@ The goal of life isn’t to reach a destination, but to enjoy the journey itself
 ---
 
 > “There is no need to fear any problem you are working on. If you are working on it, then you are influencing the outcome. It’s the problems you don’t address that should concern you.” — James Clear
+
+> “Accept life as it is. Then work to make it the way you want it to be.” — Cindy Francis
 
 You always have 3 options/choices in any circumstance/situation in life — that is:
 
