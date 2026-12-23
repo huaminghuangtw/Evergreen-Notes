@@ -1,6 +1,6 @@
 ---
 title: What success means to me
-modified: 2026-12-03
+modified: 2026-12-23
 ---
 
 > “The road to success is always under construction.” — Steve Harvey
@@ -67,8 +67,8 @@ Would I want to do this again? If the answer is yes, then it was successful.
 
 # 知行合一
 
-1. 想：知道自己想要/不想要什麼、定義自己的平衡/甜蜜點 [^5] [^6]
-2. 做：有能力真正地得到/避免自己想要/不想要 の 東西、想辦法站在上面，死都不要下來
+1. 想：知道自己想要/不想要什麼、定義自己的平衡/甜蜜點 [^5] [^6] → Know the right thing you want
+2. 做：有能力真正地得到/避免自己想要/不想要 の 東西、想辦法站在上面，死都不要下來 → Know how to get it
 
 [Life is a game of awareness and action: Awareness to understand something’s importance and action to execute on that importance.](https://www.sahilbloom.com/newsletter/11-uncommon-lessons-from-uncommon-minds)
 
