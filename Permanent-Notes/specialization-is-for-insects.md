@@ -1,6 +1,6 @@
 ---
 title: Specialization is for insects
-modified: 2026-10-05
+modified: 2026-12-24
 ---
 
 > “At some level, all humans are broad. We’re all multivariate/multifaceted, but we get summarized in pithy ways in our lives.” — Naval Ravikant
@@ -46,7 +46,7 @@ Many people call themselves “generalists” as a way to avoid specializing, bu
 # Polymath
 
 * Renaissance Man
-* A person with wide-ranging, multi-disciplinary knowledge & skills
+* A person with wide-ranging, multi-disciplinary (多角化) knowledge & skills
 * 博學多聞的通才
 
 ---
