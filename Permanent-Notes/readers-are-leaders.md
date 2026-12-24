@@ -1,6 +1,6 @@
 ---
 title: Leaders are readers
-modified: 2026-12-10
+modified: 2026-12-24
 ---
 
 > “Not all readers are leaders, but all leaders are readers.” — Harry S. Truman
@@ -47,13 +47,13 @@ See also: [Learning is the single best investment that you can make for your tim
 
 * Treat books as blogs and chapters as blog posts by roaming/stopping at will.
 * When deciding what to read, just read whatever grabs you. When it stops grabbing you, put it down.
-* Ruthlessly quit a book you’re reading whenever it no longer inspires/resonates you. (必要時要勇敢地放棄正在讀的書)
+* Ruthlessly quit a book you’re reading whenever it no longer inspires/resonates you. (必要時要勇敢地放棄正在讀的書) [^1]
 
 > “Read what you love until you love what you read.”
 
 > “I skip 2/3 of my books. The reason I skip 2/3 is because they’re embarrassing. They don’t sound like good books to read. They’ll sound trivial or silly. Who cares? I don’t have to tell everybody everything I read. I read all kinds of stuff other people consider junk or even reprehensible. I read all kinds of stuff I disagree with because they’re mind bending.”
 
-> “The truth is, I don’t read for self-improvement. I read out of curiosity and interest. The best book is the one you’ll devour.” [^1]
+> “The truth is, I don’t read for self-improvement. I read out of curiosity and interest. The best book is the one you’ll devour.” [^2]
 
 > “I always spent money on books. I never viewed that as an expense. That’s an investment to me.”
 
@@ -103,7 +103,7 @@ Reading without [taking notes](note-taking.md) is [useless](https://x.com/neuran
 
 ## Actionable Tips
 
-1. Use information dense areas [^2] or sight words [^3] to fill/prime your brain with the relevant context/patterns.
+1. Use information dense areas [^3] or sight words [^4] to fill/prime your brain with the relevant context/patterns.
 2. Find **IQ + AA = Insights, Quotes, and Actionable Advice**
 	* An insight (洞見、洞察) is a realization that changes the way you think, ideally changes the way you behave.
 
@@ -152,7 +152,7 @@ Reading without [taking notes](note-taking.md) is [useless](https://x.com/neuran
 
 # Read _from_ books. Not read _through_ books.
 
-For non-fiction and self-help, don’t feel bound to read cover to cover. Jump around, follow your curiosity, and actively connect ideas across topics (<mark>主題式閱讀 Synoptical/Comparative Reading [^4]</mark>)—you’ll gain far more value than reading straight through.
+For non-fiction and self-help, don’t feel bound to read cover to cover. Jump around, follow your curiosity, and actively connect ideas across topics (<mark>主題式閱讀 Synoptical/Comparative Reading [^5]</mark>)—you’ll gain far more value than reading straight through.
 
 **But if a book is highly recommended or grabs you from the start, read it cover to cover.** Some chapters may drag, but the real gems often come at the end—don’t skip the final pages.
 
@@ -189,7 +189,8 @@ The Collection of Unread Books - [Antilibrary](antilibrary.md)
 
 ---
 
-[^1]: _“Reading should be a pleasure, not a chore.” — Joan Rivers_
-[^2]: **THIEVES:** (1) Title (2) Headings (3) Introduction (4) Emphasized words (i.e., bold and italicized words) (4) Visual Aids (5) End of Chapter Questions (6) Summary
-[^3]: Words that you can recognize instantly without sounding them out (or use any strategies to decode).
-[^4]: [Synoptical reading is reading various books and articles on the same topic, finding and evaluating the contradictions, and forming an opinion.](https://fs.blog/reading)
+[^1]: [冷讀熱讀 by 陽志平](https://yangzhiping.com/essays/20150925/)：對少數好書，細嚼慢嚥地讀過去；對多數書籍，狼吞虎嚥地讀過去。
+[^2]: _“Reading should be a pleasure, not a chore.” — Joan Rivers_
+[^3]: **THIEVES:** (1) Title (2) Headings (3) Introduction (4) Emphasized words (i.e., bold and italicized words) (4) Visual Aids (5) End of Chapter Questions (6) Summary
+[^4]: Words that you can recognize instantly without sounding them out (or use any strategies to decode).
+[^5]: [Synoptical reading is reading various books and articles on the same topic, finding and evaluating the contradictions, and forming an opinion.](https://fs.blog/reading)
