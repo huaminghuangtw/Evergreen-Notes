@@ -1,6 +1,6 @@
 ---
 title: Money
-modified: 2026-12-12
+modified: 2026-12-24
 ---
 
 > “Money poisons you when you’ve got it, and starves you when you haven’t.” — D. H. Lawrence
@@ -162,6 +162,10 @@ Reasonable Rational
 
 * 我發現，把錢花在那些很快就消失/一下子就消耗掉/轉瞬即逝的東西上，會讓自己有種受騙的感覺。
 * Needs (需要) vs Wants (想要)
+	* 需要的東西不多
+	* 想要的東西太多
+	* 需要的東西才要
+	* 想要的東西不重要
 * [Consider spending money as a failure of imagination; a failure to solve problems by smarter means.](https://www.getrichslowly.org/early-retirement-extreme/)
 * [Your need for money is inversely related to your level of skill. Money buys convenience but more importantly, it compensates for lack of skill.](https://earlyretirementextreme.com/why-so-few-succeed.html)
 * [Money can buy happiness, but in an indirect way.](https://huam.ing/morgan-housel-understand-and-apply-the-psychology-of-money-to-gain-greater-happiness) It’s not money itself that makes you happier. It’s the thing acquired by money that actually makes you happy.
@@ -233,7 +237,7 @@ Reasonable Rational
 [^4]: _[“When you see someone driving a nice car, you rarely think, “Wow, the guy driving that car is cool.” Instead, you think, “Wow, if I had that car people would think I’m cool.” Subconscious or not, this is how people think.”](https://www.goodreads.com/quotes/11049281-when-you-see-someone-driving-a-nice-car-you-rarely)_
 [^5]: 操之在己
 [^6]: In contrast, borrowing money creates [debt’s vicious cycle](https://sketchplanations.com/debts-vicious-cycle), leading to financial strain and growing interest payments that can be difficult to escape.
-[^7]: [No one hands out money. No one is going to pay you just because they like you or think you’re cool. That’s not the way the world works. **Money earned is a direct byproduct of value created—and that value is a direct byproduct of your service of others.** It’s not talking about the thing, it’s not brainstorming about the thing, it’s not asking about the thing, it’s not thinking about the thing. The only way to create value is by doing the thing. Identify a problem, create a solution, scale the solution. Simple, not easy.](https://x.com/SahilBloom/status/1878069357760156057)
+[^7]: 人找錢困難，錢找人容易：[No one hands out money. No one is going to pay you just because they like you or think you’re cool. That’s not the way the world works. **Money earned is a direct byproduct of value created—and that value is a direct byproduct of your service of others.** It’s not talking about the thing, it’s not brainstorming about the thing, it’s not asking about the thing, it’s not thinking about the thing. The only way to create value is by doing the thing. Identify a problem, create a solution, scale the solution. Simple, not easy.](https://x.com/SahilBloom/status/1878069357760156057)
 [^8]: 錢是手段，不是目的。
 [^9]: 品質是最好的折扣 — 買一次，用一生。
 [^10]: 貪便宜買一堆，不如一次買對。
