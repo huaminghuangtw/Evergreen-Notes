@@ -1,6 +1,6 @@
 ---
 title: Be Grateful
-modified: 2026-12-02
+modified: 2026-12-24
 ---
 
 > “Tails drive everything — There are 100 billion planets in our galaxy and only one, as far as we know, with intelligent life. The fact that you are reading this book is the result of the longest tail you can imagine. That’s something to be happy about (grateful for).” — Morgan Housel
@@ -21,6 +21,9 @@ modified: 2026-12-02
 
 > 即是無論什麼事，得之於人者太多，出之於己者太少。因為需要感謝的人太多了，就感謝天罷。
 > — 陳之藩《謝天》
+
+> 一粥一飯，當思來處不易；半絲半縷，恆念物力維艱。
+> — 朱柏廬《朱子治家格言》
 
 > “Once we’re above the survival level, the difference between prosperity and poverty lies simply in our degree of gratitude.” — Vicki Robin, [Your Money or Your Life](https://www.goodreads.com/work/quotes/1509321)
 
