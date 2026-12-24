@@ -1,6 +1,6 @@
 ---
 title: Cultivate a strong bias towards action
-modified: 2026-12-23
+modified: 2026-12-24
 ---
 
 > “To be is to do.” — Immanuel Kant
@@ -64,10 +64,6 @@ modified: 2026-12-23
 
 ---
 
-The real gap is between doing _nothing_ and doing _something_.
-
----
-
 [The first minute of action](just-get-started.md) is worth more than a year of perfect planning.
 
 ---
@@ -123,9 +119,13 @@ Remember: [The world is run by people no smarter than you.](https://www.swyx.io/
 
 > “All know the way; few actually walk it.” — Bodhidharma
 
+The real gap is between doing _nothing_ and doing _something_.
+
 知易行難 ➞ 知行合一：人在「知道」（想動）和「做到」（行動）之間有很大的鴻溝
 
 [Life is a game of awareness and action: Awareness to understand something’s importance and action to execute on that importance.](https://www.sahilbloom.com/newsletter/11-uncommon-lessons-from-uncommon-minds)
+
+[Lazy Ambitious](https://shrinidhiiyer.substack.com/p/lazy-ambitious-the-worst-kind-of)
 
 ---
 
