@@ -1,6 +1,6 @@
 ---
 title: How to prepare for a marathon
-modified: 2026-12-23
+modified: 2026-12-24
 ---
 
 > [“The work is behind the scene. Competition is the easy part.” — Usain Bolt](https://youtu.be/LEIxpcYukqc?t=113s) [^1]
@@ -194,7 +194,7 @@ The crappy days build the patience and mental resilience you’ll need when your
 	* 往上，不往前
 	* 不過中線
 * 雙手輕握
-* 腹式呼吸
+* 腹式呼吸（橫膈膜呼吸）
 * [臀部、大腿出力，保持小腿、腳踝與膝蓋放鬆](https://www.facebook.com/reel/782777457834647)
 * ⭐️ 中足、前腳掌外側/前緣著地
 * 想像在身體前方處，把腳趾頭插進地裡
