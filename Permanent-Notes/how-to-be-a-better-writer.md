@@ -1,6 +1,6 @@
 ---
 title: How to be a better writer
-modified: 2026-12-22
+modified: 2026-12-24
 ---
 
 > “Either write something worth reading or do something worth writing.” — Benjamin Franklin
@@ -67,7 +67,7 @@ modified: 2026-12-22
 
 	> “Someone once asked Somerset Maughham if he wrote on a schedule or only when struck by inspiration. “I write only when inspiration strikes,” he replied. “Fortunately it strikes every morning at nine o’clock sharp.”” — Steven Pressfield, [The War of Art](https://www.goodreads.com/work/quotes/722104)
 
-	> [“Having something you have to do every day. It’s not that you have something to say. It’s that you find out what you have to say.” — Austin Kleon](https://youtu.be/vyVpRiqOvt4?t=9m46s)
+	> [“Having something you have to do every day. It’s not that you have something to say. It’s that you find out what you have to say.” — Austin Kleon](https://youtu.be/vyVpRiqOvt4?t=9m46s) [^1]
 
 	* [Writing is just putting words on a page.](https://herbertlui.net/dont-think-to-write-write-to-think/) [All it takes is to sit down and write one sentence, and then another, and then another.](https://quarter--mile.com/Writing-About-Writing)
 	* The best writers don’t find time to write. They make time to write.
@@ -96,7 +96,7 @@ modified: 2026-12-22
 	* Timing: when you find/notice themes/trends/patterns emerging in your daily shares on social media sites
 	* [Stock and flow](https://snarkmarket.com/2010/4890/) / [Snarkmarket](https://snarkmarket.com/)
 		* _Flow is the feed. It’s the posts and the tweets. It’s the stream of daily and sub-daily updates that reminds people you exist._
-		* _Stock is the durable stuff. It’s the content you produce that’s as interesting in two months (or two years) as it is today. It’s what people discover via search. It’s what spreads slowly but surely, building fans over time._ [^1]
+		* _Stock is the durable stuff. It’s the content you produce that’s as interesting in two months (or two years) as it is today. It’s what people discover via search. It’s what spreads slowly but surely, building fans over time._ [^2]
 * Stop/end each daily writing session in the midst of a sentence, paragraph, or chapter—right where you know exactly what comes next, even if inspiration is flowing. By creating your own “cliffhanger,” you prime your mind with a clear starting point for the next session. This leverages the Zeigarnik Effect, making it easier to resume, preserving momentum and enthusiasm, and ensuring each return feels fresh and inviting.
 
 	> “You always stop when you know what is going to happen next, you go on from there. You write until you come to a place where you still have your juice and know what will happen next and you stop and try to live through until the next day when you hit it again. It is the wait until that next day that is hard to get through.” — Ernest Hemingway
@@ -131,7 +131,7 @@ modified: 2026-12-22
 
 	> [“Good ideas are easy to write, bad ideas are hard. Writer’s block usually indicates more about your ideas than your writing.” — Morgan Housel](https://collabfund.com/blog/little-rules-about-big-things/)
 
-	* “_Do I think this would be interesting/useful to at least 1 person in the world?_” [^2]
+	* “_Do I think this would be interesting/useful to at least 1 person in the world?_” [^3]
 	* “_What would I wish I know a week/month/year ago?_”
 * Write to your former/younger self, i.e., Past You
 
@@ -146,17 +146,17 @@ modified: 2026-12-22
 		> Your audience isn’t some random person “out there.” Your audience is YOU, 2 years ago.
 
 * [Document, Don’t Create](https://youtu.be/RVKofRN1dyI)
-* [My writing should be opinionated, not hedged. I should prioritize my opinion over summarizing others. For second-hand information, I should add value by connecting ideas or sharing my thoughts.](https://chengweihu.com/writing-manifesto/) [^3]
+* [My writing should be opinionated, not hedged. I should prioritize my opinion over summarizing others. For second-hand information, I should add value by connecting ideas or sharing my thoughts.](https://chengweihu.com/writing-manifesto/) [^4]
 
 	> “Writing is an act of ego, and you might as well admit it.” — William Zinsser, [On Writing Well: The Classic Guide To Writing Nonfiction](https://www.goodreads.com/work/quotes/1139032)
 
-* Difficulty is a quality signal. High-quality content is everything—put your soul into every piece of content you write. Don’t write platitudes [^4]. Write for legacy. Write ideas that changed the way the world thinks. (時效性 Timeless > 及時性 Timely)
+* Difficulty is a quality signal. High-quality content is everything—put your soul into every piece of content you write. Don’t write platitudes [^5]. Write for legacy. Write ideas that changed the way the world thinks. (時效性 Timeless > 及時性 Timely)
 
 	> “The deeper the truth in a creative work, the longer it will live.” — Charlie Chaplin
 
 	> “Writing a very personal journey, but that doesn’t mean it has to be a slow one. Sometimes, all it takes is a new way of looking at the problem to change everything.” — Rachel Aaron, [2,000 to 10,000: How to Write Faster, Write Better, and Write More of What You Love](https://www.goodreads.com/work/quotes/21879311)
 
-	> [“A lot of good writing makes points that people already intuitively know but haven’t yet put into words. [^4] It works because readers learn something new without having to expend much energy questioning whether it’s true. The alternatives are points that are **obvious and well known (boring)** or **something that’s non-obvious and unknown (often takes too much effort to understand and impatient readers leave)**.” — Morgan Housel](https://collabfund.com/blog/little-rules-about-big-things/)
+	> [“A lot of good writing makes points that people already intuitively know but haven’t yet put into words. [^5] It works because readers learn something new without having to expend much energy questioning whether it’s true. The alternatives are points that are **obvious and well known (boring)** or **something that’s non-obvious and unknown (often takes too much effort to understand and impatient readers leave)**.” — Morgan Housel](https://collabfund.com/blog/little-rules-about-big-things/)
 
 	> “Like most blogs worth my attention, this blog is updated only infrequently. That is because the authors of blogs worth my attention only post when they have something to say that is true, relevant and not already known by their audience. Most of the human race does not have the skill to know when an idea has these three properties. The skill is particularly rare in the fields of politics and economics, which is why this blog is such a rare and valuable thing.” — Richard Hollerith
 
@@ -241,16 +241,16 @@ modified: 2026-12-22
 
 	> No one who has something original or important to say will willingly run the risk of being misunderstood; people who write obscurely are either unskilled in writing or up to mischief.” — William Zinsser
 
-	> “I didn’t have time to write a short letter, so I wrote a long one instead.” — Mark Twain [^5]
+	> “I didn’t have time to write a short letter, so I wrote a long one instead.” — Mark Twain [^6]
 
 	> “Do not say a little in many words but a great deal in a few.” — Pythagoras
 
 	> “One of the hardest things I’ve had to learn as a writer is that while virtually any story can be a good book if done correctly, not every story should. It’s possible to have an amazing idea and still lack the interest necessary to polish it to publication level shine. I can not tell you the number of books I’ve plotted, written 30k words in, and then abandoned because I simply could not stand to look at them another second. Every single one of these ideas looked great on paper, and maybe in another author’s hands they could have been golden, but in the end I just didn’t care enough to push through.” — Rachel Aaron, [2,000 to 10,000: How to Write Faster, Write Better, and Write More of What You Love](https://www.goodreads.com/work/quotes/21879311)
 
-	* [Cut out everything that’s not surprising.](https://sivers.org/d22) [Kill your darlings.](https://medium.com/swlh/kill-your-darlings-ac3f8a00920b) [^6]
+	* [Cut out everything that’s not surprising.](https://sivers.org/d22) [Kill your darlings.](https://medium.com/swlh/kill-your-darlings-ac3f8a00920b) [^7]
 	* Leave out all parts that readers tend to skip. Get into the point.
 	* 簡練意味著把最精簡的文字，做最精確的排列。
-	* 假傳萬卷書，真傳一句話。[^7]
+	* 假傳萬卷書，真傳一句話。[^8]
 	* Compress words, but maximize emotion and understanding. The same way compression yoga pants make the butt look perky. The best writing feels effortless to read.
 		* “Sticky Ideas” = [Total amount of emotion] × [How simple it is to understand]
 			* A [truism](https://truisms.ginatrapani.org/) is a statement that is **so obviously true** and doesn’t offer new or meaningful insight. It often sounds wise or profound but simply states what everyone already knows—like saying “If you don’t sleep, you’ll get tired.” or “Everyone dies eventually.” Truisms are commonly used in everyday language, speeches, or writing to appear thoughtful, but they tend to lack depth or usefulness because they state the obvious.
@@ -372,7 +372,7 @@ modified: 2026-12-22
 * Focus on one single idea as the lead magnet — the smallest/minimum viable idea you can write about — good writing orbits around a single point so as to create constraints/boundaries
 * 1 idea on 1 page using 100–300 words: say more with fewer words
 	* Fits into a screenshot
-	* Write small. Write more. → Blogchain ([Blog Series](https://jamierubin.net/blog-series/)) ([Blogroll](https://blogroll.org/)) [^8] [^9]
+	* Write small. Write more. → Blogchain ([Blog Series](https://jamierubin.net/blog-series/)) ([Blogroll](https://blogroll.org/)) [^9] [^10]
 * The Classic 1/3/1 Writing Rhythm
 	* Beginning: Open with 1 clear sentence
 	* Middle: Build the point over the next 4 sentences
@@ -461,7 +461,7 @@ FAST Writing: Find, Assemble, Speak, Teach
 * One of the biggest mistakes beginner writers make is thinking they have to be an “expert” to write about something. But this is wrong. The truth is, **people don’t want to learn from experts. They prefer to learn from those just a few steps ahead of them on the same path.** You don’t need to be an expert or have all the answers to share your work. Beginners can easily help other beginners. Make people better at something they want to be better at. All you have to do is show your work. Think of your work as a never-ending process. You can share your _journey_ in a way that helps/benefits others, rather than the _finished product_.
 	* 最好的讀者，是兩年前的自己：人們更願意向那些在同一條路上領先他們幾步的人學習，而不是向專家學習。
 		* Tutor (助教) vs Professor (教授)
-* Another common mistake that beginner writers make is thinking they can only write “unique” ideas. But the truth is that no one ever had an original idea. Originality is myth/overrated. [^10] [^11] [Originality just means hiding your sources.](https://sive.rs/htl23) [Creativity is just connecting things.](https://www.goodreads.com/quotes/1031045-creativity-is-just-connecting-things-when-you-ask-creative-people) New things are usually a combination of existing things. [^12] Everything we come up with is a recombination or a remix of (past) things that came before. All creativity stands on the shoulders of giants. True originality consists not in a new manner, but in a new vision. [^13] — Seek truth, not originality. If you have an idea but think “someone has already done that,” just remember there are 1,010 published biographies of Winston Churchill. It doesn’t matter if it’s already written before, because it hasn’t been written by you. Do it in your own way. Steal like an artist. [^14] Just cite the sources. [^15]
+* Another common mistake that beginner writers make is thinking they can only write “unique” ideas. But the truth is that no one ever had an original idea. Originality is myth/overrated. [^11] [^12] [Originality just means hiding your sources.](https://sive.rs/htl23) [Creativity is just connecting things.](https://www.goodreads.com/quotes/1031045-creativity-is-just-connecting-things-when-you-ask-creative-people) New things are usually a combination of existing things. [^13] Everything we come up with is a recombination or a remix of (past) things that came before. All creativity stands on the shoulders of giants. True originality consists not in a new manner, but in a new vision. [^14] — Seek truth, not originality. If you have an idea but think “someone has already done that,” just remember there are 1,010 published biographies of Winston Churchill. It doesn’t matter if it’s already written before, because it hasn’t been written by you. Do it in your own way. Steal like an artist. [^15] Just cite the sources. [^16]
 
 	> 你寫的最重要的文章，是某人閱讀的第二篇文章。
 	>
@@ -483,18 +483,19 @@ FAST Writing: Find, Assemble, Speak, Teach
 * <https://dilbertblog.typepad.com/the_dilbert_blog/2007/06/the_day_you_bec.html>
 * <https://stevenpressfield.com/2009/10/writing-wednesdays-2-the-most-important-writing-lession-i-ever-learned/>
 
-[^1]: 經過時間沉澱的東西，回頭看總是特別有意思。
-[^2]: Usefulness > Truthfulness (Pragmatism 實用主義)
-[^3]: [hedge 拐彎抹角；迴避](https://dictionary.cambridge.org/zht/%E8%A9%9E%E5%85%B8/%E8%8B%B1%E8%AA%9E-%E6%BC%A2%E8%AA%9E-%E7%B9%81%E9%AB%94/hedge)
-[^4]: A truism (自明之理；陳腔濫調；老生常談；不言而喻的話；老掉牙的說法) is a statement that is **so obviously true** and doesn’t offer new or meaningful insight. It often sounds wise or profound but simply states what everyone already knows—like saying “If you don’t sleep, you’ll get tired.” or “Everyone dies eventually.” Truisms are commonly used in everyday language, speeches, or writing to appear thoughtful, but they tend to lack depth or usefulness because they state the obvious.
-[^5]: This quote highlights a fundamental truth about writing: _brevity requires effort._ At first glance, it may seem counterintuitive—how can writing something short take more time than writing something long? But in reality, distilling thoughts into a concise and impactful form demands deep thinking, careful revision, and a sharp focus on clarity.
-[^6]: _“Kill your darlings, kill your darlings, even when it breaks your egocentric little scribbler’s heart, kill your darlings.” — Stephen King_
-[^7]: _「盡信書，則不如無書」—《孟子》第十四卷盡心篇下_
-[^8]: Or simple use tags
-[^9]: <https://manuelmoreale.com/blogroll>
-[^10]: [When creating art, books, stories—anything—don’t let the pursuit of originality freeze you. There’s something much more important than originality anyway: **resonance**. And resonance is something you can repeatedly accomplish. Resonance is expressing an idea so cleanly and truthfully, in a way that speaks to today’s sensibilities, that people can’t help but absorb it. It’s familiar yet relatable storytelling that reveals a simple truth and, for a moment, takes over the reader’s mind. Retelling an age-old story with more truth and better narrative is more powerful than originality: after all, _you’ll rarely change someone’s life by telling them something new, but you can reliably affect them by saying something so well that it compels them to lean in._](https://www.julian.com/blog/creativity-faucet)
-[^11]: I find it valuable to build ideas from my own notes and journals — a **bottom-up approach** inspired by the [_Zettelkasten Method_](https://en.wikipedia.org/wiki/Zettelkasten). This process turns writing into an act of synthesis rather than imitation. By drawing connections among diverse materials, my work naturally becomes a kind of **authentic [pastiche](https://www.google.com/search?q=pastiche)/[hodgepodge](https://www.google.com/search?q=hodgepodge)** — a **creative mosaic** shaped by multiple influences and unified by my own perspective. In this way, <mark>originality emerges from the thoughtful recombination of what I’ve learned, observed, and experienced.</mark>
-[^12]: For example, Jazz is a vibrant blend of European instruments and African rhythms, characterized by syncopation, improvisation, and a unique musical dialogue that bridges diverse cultural traditions.
-[^13]: by Edith Wharton
-[^14]: 畢卡索曾說：「好的藝術家懂得模仿，偉大的藝術家善於偷取/渡。（“Good artists copy, great artists steal.”）」因此，竊取偉大的點子沒有什麼好羞恥的。
-[^15]: Plagiarism happens when you copy and paste somebody else’s ideas without attribution. That’s not okay. You can avoid it by following two rules: (1) if you use an author’s ideas verbatim, give the original author credit, and (2) when in doubt, acknowledge the source of your ideas.
+[^1]: 「有事想說」就是開始寫文章的最好時機。
+[^2]: 經過時間沉澱的東西，回頭看總是特別有意思。
+[^3]: Usefulness > Truthfulness (Pragmatism 實用主義)
+[^4]: [hedge 拐彎抹角；迴避](https://dictionary.cambridge.org/zht/%E8%A9%9E%E5%85%B8/%E8%8B%B1%E8%AA%9E-%E6%BC%A2%E8%AA%9E-%E7%B9%81%E9%AB%94/hedge)
+[^5]: A truism (自明之理；陳腔濫調；老生常談；不言而喻的話；老掉牙的說法) is a statement that is **so obviously true** and doesn’t offer new or meaningful insight. It often sounds wise or profound but simply states what everyone already knows—like saying “If you don’t sleep, you’ll get tired.” or “Everyone dies eventually.” Truisms are commonly used in everyday language, speeches, or writing to appear thoughtful, but they tend to lack depth or usefulness because they state the obvious.
+[^6]: This quote highlights a fundamental truth about writing: _brevity requires effort._ At first glance, it may seem counterintuitive—how can writing something short take more time than writing something long? But in reality, distilling thoughts into a concise and impactful form demands deep thinking, careful revision, and a sharp focus on clarity.
+[^7]: _“Kill your darlings, kill your darlings, even when it breaks your egocentric little scribbler’s heart, kill your darlings.” — Stephen King_
+[^8]: _「盡信書，則不如無書」—《孟子》第十四卷盡心篇下_
+[^9]: Or simple use tags
+[^10]: <https://manuelmoreale.com/blogroll>
+[^11]: [When creating art, books, stories—anything—don’t let the pursuit of originality freeze you. There’s something much more important than originality anyway: **resonance**. And resonance is something you can repeatedly accomplish. Resonance is expressing an idea so cleanly and truthfully, in a way that speaks to today’s sensibilities, that people can’t help but absorb it. It’s familiar yet relatable storytelling that reveals a simple truth and, for a moment, takes over the reader’s mind. Retelling an age-old story with more truth and better narrative is more powerful than originality: after all, _you’ll rarely change someone’s life by telling them something new, but you can reliably affect them by saying something so well that it compels them to lean in._](https://www.julian.com/blog/creativity-faucet)
+[^12]: I find it valuable to build ideas from my own notes and journals — a **bottom-up approach** inspired by the [_Zettelkasten Method_](https://en.wikipedia.org/wiki/Zettelkasten). This process turns writing into an act of synthesis rather than imitation. By drawing connections among diverse materials, my work naturally becomes a kind of **authentic [pastiche](https://www.google.com/search?q=pastiche)/[hodgepodge](https://www.google.com/search?q=hodgepodge)** — a **creative mosaic** shaped by multiple influences and unified by my own perspective. In this way, <mark>originality emerges from the thoughtful recombination of what I’ve learned, observed, and experienced.</mark>
+[^13]: For example, Jazz is a vibrant blend of European instruments and African rhythms, characterized by syncopation, improvisation, and a unique musical dialogue that bridges diverse cultural traditions.
+[^14]: by Edith Wharton
+[^15]: 畢卡索曾說：「好的藝術家懂得模仿，偉大的藝術家善於偷取/渡。（“Good artists copy, great artists steal.”）」因此，竊取偉大的點子沒有什麼好羞恥的。
+[^16]: Plagiarism happens when you copy and paste somebody else’s ideas without attribution. That’s not okay. You can avoid it by following two rules: (1) if you use an author’s ideas verbatim, give the original author credit, and (2) when in doubt, acknowledge the source of your ideas.
