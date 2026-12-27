@@ -1,6 +1,6 @@
 ---
 title: Integrity
-modified: 2026-11-25
+modified: 2026-12-26
 ---
 
 > “Trust is earned in drops and lost in buckets. Unwavering honesty will help seal in trust.” — Kevin Kelly, [Excellent Advice for Living: Wisdom I Wish I’d Known Earlier](https://www.goodreads.com/work/quotes/98113859)
@@ -17,17 +17,23 @@ You must have your own **moral codes / internal yardstick** which you trying to 
 
 ---
 
-誠信/正直/誠懇，專指職業上的道德。
+誠信／正直／誠懇，專指職業上的道德。
+
+---
+
+台積電 [企業核心價值](https://www.tsmc.com/chinese/aboutTSMC/values) 之首 [^1]
+
+> 不做壞事（Do no evil）：寧可被客戶辜負，也不願先背棄客戶。
 
 ---
 
 # Personal Traits
 
-* 「直話直說」
-* 「說到做到」
-* 「言行合一」
-* 「嚴格執行」
-* 「以身作則」
+* 有話直說
+* 說到做到 [^2]
+* 言行合一
+* 嚴格執行
+* 以身作則
 
 ---
 
@@ -63,3 +69,6 @@ From [Edward Packard](https://edwardpackard.com/)’s _[Nine Things I Learned In
 僧人抬起頭，目光平靜而誠懇，輕聲回答：
 
 「**我會知道。**」
+
+[^1]: 誠信正直（Integrity）、承諾（Commitment）、創新（Innovation）、客戶信任關係（Customertrust），簡稱「ICIC」
+[^2]: 一言九鼎
