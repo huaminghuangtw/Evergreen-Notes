@@ -1,6 +1,6 @@
 ---
 title: Leadership
-modified: 2026-12-19
+modified: 2026-12-26
 ---
 
 > “To lead people, walk beside them.” — Lao Tzu
@@ -116,6 +116,10 @@ You serve people by:
 
 1. 以「力」壓人的「霸道」
 2. 以「德」服人的「王道」（孫文）
+
+---
+
+[Great leaders are great sloganeers.](https://www.linkedin.com/posts/davidperell_great-leaders-are-great-sloganeers-they-activity-7166853144633626624-WTk4)
 
 ---
 
