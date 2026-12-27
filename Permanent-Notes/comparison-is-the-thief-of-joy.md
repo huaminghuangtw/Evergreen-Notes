@@ -1,6 +1,6 @@
 ---
 title: Comparison is the thief of joy
-modified: 2026-10-05
+modified: 2026-12-26
 ---
 
 > ”Don’t bother just to be better than your contemporaries or predecessors. Try to be better than yourself.” — William Faulkner
@@ -25,6 +25,10 @@ modified: 2026-10-05
 ---
 
 人比人，氣死人；蛋餅比蛋餅，起士蛋餅…
+
+---
+
+<mark>Life is a single-player game. The real battle is within. It’s all internal.</mark>
 
 ---
 
