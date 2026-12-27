@@ -1,6 +1,6 @@
 ---
 title: Kindness
-modified: 2026-10-03
+modified: 2026-12-27
 ---
 
 > “Kindness is a language which the deaf can hear and the blind can see.” — Mark Twain
@@ -32,6 +32,10 @@ modified: 2026-10-03
 ---
 
 = 仁慈 = 慈悲
+
+---
+
+Kindness is costless but also priceless.
 
 ---
 
