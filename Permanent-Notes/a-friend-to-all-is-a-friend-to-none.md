@@ -1,6 +1,6 @@
 ---
 title: A friend to all is a friend to none
-modified: 2026-09-03
+modified: 2026-12-27
 ---
 
 > “When the character of a man is not clear to you, look at his friends.” — Japanese proverb
@@ -16,6 +16,12 @@ modified: 2026-09-03
 > [Fremde sind Freunde, die man nur noch nicht kennengelernt hat.](https://www.godic.net/home/dailysentence/2663f4f2-2119-4048-9bb4-a4fafe7ec25b)
 >
 > 陌生人只是那些我們還沒來得及認識的朋友。
+
+> [“In the sweetness of friendship let there be laughter, and sharing of pleasures. For in the dew of little things the heart finds its morning and is refreshed.” — Khalil Gibran](http://brainyquote.com/quotes/khalil_gibran_162061)
+
+> [Freunde sind wie Sterne, man sieht sie zwar nicht immer, aber sie sind immer da.](http://www.godic.net/home/dailysentence/a73828eb-b3de-43b2-b785-5a5c574c2448)
+>
+> 朋友就像星星，你並不總是能看到他們，但他們總是在那裡。
 
 ---
 
