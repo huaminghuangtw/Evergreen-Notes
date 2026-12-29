@@ -1,6 +1,6 @@
 ---
 title: Death
-modified: 2026-12-05
+modified: 2026-12-29
 ---
 
 > “Dying is active. Dying is not what happens to you. Dying is what you do.” — Stephen Jenkinson, [Die Wise: A Manifesto for Sanity and Soul](https://www.goodreads.com/work/quotes/42243793)
@@ -20,6 +20,10 @@ modified: 2026-12-05
 ---
 
 人生是一張單程票
+
+---
+
+不以生為始，不以死告終。生或死，不過是生命的其中一環。
 
 ---
 
