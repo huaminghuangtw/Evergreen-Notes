@@ -1,6 +1,6 @@
 ---
 title: Your relationship with yourself sets the tone for every other relationships you have
-modified: 2026-11-17
+modified: 2026-12-29
 ---
 
 > “Your relationship with yourself sets the tone for every other relationship you have.” — Robert Holden
@@ -20,6 +20,10 @@ modified: 2026-11-17
 ---
 
 Think for yourself, not of yourself. Think of others, not for others.
+
+---
+
+If you’re mostly sad when you are single, you’ll be worse when you will marry.
 
 ---
 
