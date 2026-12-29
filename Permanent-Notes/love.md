@@ -1,6 +1,6 @@
 ---
 title: Love
-modified: 2026-12-12
+modified: 2026-12-29
 ---
 
 > “Love is the absence of judgment.” — Dalai Lama
@@ -87,7 +87,7 @@ modified: 2026-12-12
 
 ---
 
-Remem­ber that love for­gives every­thing.
+A very useful question to flush people out on a first date: **How are you crazy/mad?**
 
 ---
 
