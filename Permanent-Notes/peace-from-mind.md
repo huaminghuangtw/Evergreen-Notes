@@ -1,6 +1,6 @@
 ---
 title: Peace from mind
-modified: 2026-12-18
+modified: 2026-12-29
 ---
 
 > “I once asked a monk how he found peace. “I say ‘yes,’” he’d said. “To all that happens, I say ‘yes.” — Kamal Ravikant, [Love Yourself Like Your Life Depends On It](https://www.goodreads.com/work/quotes/21367410)
@@ -57,7 +57,7 @@ Not having the urge to explain or defend yourself is real inner peace.
 
 ---
 
-《般若波羅蜜多心經》第一句「**觀自在菩薩**」，點出欲得「自在」，須在「觀」字下工夫。「觀」即內觀自覺：以正觀、正思惟，覺察每個起心動念，不比較、不計較、不強求，使「[六根](https://www.google.com/search?q=六根)」[^2] 接觸「[六塵](https://www.google.com/search?q=六塵)」[^3]，而不生貪欲執取，就能漸漸消除貪瞋癡三毒，擺脫煩惱、痛苦的束縛，讓心得得到清淨，回歸靈明善良的本性。
+《般若波羅蜜多心經》第一句「**觀自在菩薩**」，點出欲得「自在」，須在「觀」字下工夫。「觀」即內觀自覺：以正觀、正思惟，覺察每個起心動念，不比較、不計較、不強求，使「[六根](https://www.google.com/search?q=六根)」[^2] 接觸「[六塵](https://www.google.com/search?q=六塵)」[^3]，而不生貪欲執取，就能漸漸消除「貪瞋癡」三毒 [^4]，擺脫煩惱、痛苦的束縛，讓心得得到清淨，回歸靈明善良的本性。
 
 ---
 
@@ -66,3 +66,4 @@ Not having the urge to explain or defend yourself is real inner peace.
 [^1]: 這需要深厚的底氣。
 [^2]: 接收資訊的感官：眼、耳、鼻、舌、身、意。
 [^3]: 感官所接觸的對象：色、聲、香、味、觸、法。
+[^4]: 貪念是走下坡路的開始，瞋（ㄔㄣ）念是業障的開始，癡念是六道輪回的開始。所以佛菩薩要我們起心動念都要生起覺照。
