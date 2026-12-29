@@ -1,6 +1,6 @@
 ---
 title: Intentional Living
-modified: 2026-12-10
+modified: 2026-12-29
 ---
 
 > [“Your goal in life is to be able to say on the day before you die that you have fully become yourself.” — Kevin Kelly](https://tim.blog/2023/04/26/kevin-kelly-excellent-advice-for-living/)
@@ -42,6 +42,14 @@ modified: 2026-12-10
 ---
 
 = 有意識地生活 = Live deliberately
+
+---
+
+[Die empty](die-empty.md)
+
+---
+
+用轉開果醬瓶蓋的力道過生活
 
 ---
 
