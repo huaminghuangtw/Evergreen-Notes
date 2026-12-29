@@ -1,7 +1,9 @@
 ---
 title: You are the average of the five people you associate with most
-modified: 2026-07-21
+modified: 2026-12-29
 ---
+
+r
 
 > “You are the average of the five people you spend the most time with.” — Jim Rohn
 
