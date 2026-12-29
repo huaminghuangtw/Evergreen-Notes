@@ -1,6 +1,6 @@
 ---
 title: How to prepare for a marathon
-modified: 2026-12-24
+modified: 2026-12-29
 ---
 
 > [“The work is behind the scene. Competition is the easy part.” — Usain Bolt](https://youtu.be/LEIxpcYukqc?t=113s) [^1]
@@ -72,6 +72,8 @@ A rising heart rate means you need more easy miles. Easy runs build aerobic fitn
 | Long Run           | 75–180 min | 65–75% max HR | Build endurance, glycogen efficiency, mental toughness |
 
 ---
+
+# 讓自己想念跑步
 
 * If you run your recovery/easy days properly, you can continue training without any full rest days. However, it’s important to build up gradually, and I recommend including a **de-load week** every third or fourth week, depending on how you feel at the end of a week.
 	1. Reduce Weekly Mileage: Cut your total running distance by 20–40% compared to your peak training weeks.
