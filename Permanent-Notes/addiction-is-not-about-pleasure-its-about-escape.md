@@ -1,6 +1,10 @@
 ---
 title: Addiction is not about pleasure, it’s about escape
-modified: 2026-09-03
+modified: 2026-12-29
+---
+
+Addiction is any pattern of behavior where you cannot [stand to be with yourself](solitude.md).
+
 ---
 
 # The Rat Park Experiment
