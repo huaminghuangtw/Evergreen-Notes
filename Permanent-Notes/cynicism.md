@@ -1,6 +1,10 @@
 ---
 title: Cynicism
-modified: 2026-09-03
+modified: 2026-12-29
+---
+
+> “Inside every cynical person, there is a disappointed idealist.” — George Carlin
+
 ---
 
 = 犬儒主義 = 憤世忌俗 = 厭世
