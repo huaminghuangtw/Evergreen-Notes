@@ -126,6 +126,10 @@ Growing in love > Falling in love
 
 ---
 
+The older I get, the more I realize that love isn’t just about finding someone you’re attracted to. It’s about finding someone whose actions make you feel respected, understood, and emotionally safe.
+
+---
+
 # The Secret To Love: Become What You Seek / Be The Person You Want To Meet
 
 > “To find a worthy mate, be worthy of a worthy mate.” — Charlie Munger
