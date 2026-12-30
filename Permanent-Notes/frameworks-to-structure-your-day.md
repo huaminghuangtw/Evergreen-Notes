@@ -1,6 +1,6 @@
 ---
 title: Frameworks to structure your day
-modified: 2026-12-18
+modified: 2026-12-29
 ---
 
 > [Live life by design, not default.](https://fs.blog/david-foster-wallace-this-is-water/) [^1] Make each day your masterpiece. How you spend your days is how you spend your life.
@@ -24,7 +24,7 @@ modified: 2026-12-18
 	> 工作應該圍繞著生活，而不是延伸出生活。[^2]
 	> — [王木木](https://smarter01.com/%e9%97%9c%e6%96%bc%e6%88%91/)
 
-	> 如果成就的代價是生活的其他面向，那代價就太高了。
+	> 如果成就的代價是生活的其他面向，那代價就太高了。[^3]
 	> —《[我得了不想上班的病](https://readingoutpost.com/the-cure-for-burnout/)》
 
 * [Spend a handful of hours a day going fast. Crush a gym session. Do deep work on a project you care about. Spend the rest of the day going slow. Take walks. Read books. Get a long dinner with friends. Either way, avoid the anxious middle (半調子) where you never truly relax or truly move forward.](https://x.com/charlesmiller_7/status/1897358851776610720)
@@ -91,7 +91,7 @@ modified: 2026-12-18
 
 		> 跟家人、朋友、小孩或自己，好好連結、給予更多的愛，創造回憶
 
-* The 4 Quarters Rule [^3]
+* The 4 Quarters Rule [^4]
 	* Reframe each day as 4 quarters:
 		* **Quarter 1 (Morning)**
 			* Morning routine, deep creative work, etc.
@@ -121,7 +121,7 @@ modified: 2026-12-18
 	* In the afternoon, exercise your body
 	* In the evening, educate your brain
 * 3Rs for unwind routine
-	* [Reflect & Review](reflect-and-review.md) [^4]
+	* [Reflect & Review](reflect-and-review.md) [^5]
 	* Read (Light/Pleasure Reading)
 	* Relax
 * 3Ds
@@ -137,5 +137,6 @@ modified: 2026-12-18
 
 [^1]: 反被動人生
 [^2]: Work-Life Balance → Work-Life Integration
-[^3]: _“Instead of feeling that you’ve blown the day and thinking, “I’ll get back on track tomorrow,” try thinking of each day as a set of four quarters: morning, midday, afternoon, evening. If you blow one quarter, you get back on track for the next quarter. Fail small, not big.” — Gretchen Rubin, Better Than Before_ [@rubinBetterMasteringHabits2015]
-[^4]: 每日自省吾身
+[^3]: 社畜：80% 以上的時間都在工作，沒有時間留給個人目標和生活。
+[^4]: _“Instead of feeling that you’ve blown the day and thinking, “I’ll get back on track tomorrow,” try thinking of each day as a set of four quarters: morning, midday, afternoon, evening. If you blow one quarter, you get back on track for the next quarter. Fail small, not big.” — Gretchen Rubin, Better Than Before_ [@rubinBetterMasteringHabits2015]
+[^5]: 每日自省吾身
