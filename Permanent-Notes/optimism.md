@@ -1,6 +1,6 @@
 ---
 title: Optimism
-modified: 2026-12-10
+modified: 2026-12-30
 ---
 
 > “Turn your face to the sun, as flowers know how to do.” — Ming-Dao Deng [^1]
@@ -72,6 +72,16 @@ A positive mind finds a way it can be done; A negative mind looks for all the wa
 > Choosing optimism and joy doesn’t mean you can’t have standards. All it means is that you don’t have to vocalize those standards all of the time.
 
 > Being optimistic and feeling the full range of human emotions are not mutually exclusive.
+
+---
+
+# 天無絕人之路
+
+> When God closes a door, he must open another window.
+>
+> 當上帝為你關了一扇門，祂同時會幫你開一扇窗。
+
+> “The world doesn’t always give you want, but it often gives you what you need.” — Naval Ravikant
 
 ---
 
