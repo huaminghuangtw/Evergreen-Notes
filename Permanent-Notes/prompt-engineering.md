@@ -1,13 +1,13 @@
 ---
 title: Prompt Engineering
-modified: 2026-09-30
+modified: 2027-01-01
 ---
 
 # When You’re Writing the Prompt
 
 > Source: [Prompting Best Practices - Claude](https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/claude-prompting-best-practices)
 
-1. **Set the frame first.** Give a **role** in the system prompt, patterned as _expert + task_: “You are a helpful coding assistant specializing in Python.” Be explicit about format and constraints, and use numbered steps when order or completeness matters.
+1. **Set the frame (人設) first.** Give a **role** in the system prompt, patterned as _expert + task_: “You are a helpful coding assistant specializing in Python.” Be explicit about format and constraints, and use numbered steps when order or completeness matters.
 2. **Be imperative, clear, and concrete.** Ask for the change, not for suggestions; say what _to do_, not what to avoid.
 	 * **Less effective:** “Can you suggest some changes to improve this function?”
 	 * **More effective:** “Change this function to improve its performance.”
