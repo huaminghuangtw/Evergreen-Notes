@@ -1,6 +1,6 @@
 ---
 title: The Zeigarnik Effect
-modified: 2026-09-03
+modified: 2027-01-01
 ---
 
 [@oyamaHemingwayEffectHow2018]
@@ -21,4 +21,4 @@ This technique aids in…
 * maintaining continued forward momentum.
 * enhancing natural curiosity and creativity by allowing your subconscious mind to work on the problem during breaks.
 
-[^1]: 被打斷或許不是一件壞事，因爲每一個干擾出現時，就創造了一個決策時刻/決定點。
+[^1]: 被打斷或許不是一件壞事，因爲每一個干擾出現時，就創造了一個決策時刻／決定點（Decisive Moment）。
