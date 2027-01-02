@@ -1,6 +1,6 @@
 ---
 title: Judgment is the most important skill in an age of infinite leverage
-modified: 2026-12-01
+modified: 2027-01-02
 ---
 
 > “Good judgment comes from experience, and a lot of experience comes from bad judgment.” — Rita Mae Brown / Will Rogers
@@ -17,14 +17,28 @@ modified: 2026-12-01
 
 > “Rare are those people who use the mind; few use the heart; and really unique are those who use both.” — Levi-Montalcini
 
+> [“In this new era, the best founders will be tastemakers, and the best venture capitalists arbiters of taste. Because in a world where anyone can create anything, taste is what matters.” — Anu Atluru](https://www.workingtheorys.com/p/taste-is-eating-silicon-valley)
+
 ---
 
 > [“When judgment becomes sufficiently refined, we call it taste.” — Naval Ravikant](https://x.com/naval/status/1715219086735483344)
 
-= 嗅覺 = 品味 = 眼光 = Taste
+= 嗅覺 = 品味 = 美感 = 眼光 = Taste
 
 > 要成為一個有品味的人，光是能從作品中看見美，並理解美在哪裡，還不夠。你必須真正感受到美，並且為之動容。然而，光是有所感受、受到觸動，也還不夠；你還必須能夠辨別不同感受之間細微的差異。
 > — 法國哲學家伏爾泰
+
+---
+
+知識的廣度決定一個人的品味。
+
+---
+
+Taste isn’t about perfectionism; it’s about maintaining exceptionally high standards for **quality**.
+
+---
+
+[In a world of scarcity, we treasure tools. In a world of abundance, we treasure taste.](https://www.workingtheorys.com/p/taste-is-eating-silicon-valley) [Learn your taste. Trust your taste. And make a very short list of others whose taste you respect. The rest is usually just noise.](https://x.com/anuatluru/status/1780723776264556700)
 
 ---
 
