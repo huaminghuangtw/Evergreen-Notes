@@ -1,6 +1,6 @@
 ---
 title: Simple is beautiful
-modified: 2026-08-03
+modified: 2027-01-02
 ---
 
 > “Simple is good. Simple is easier. Simple is more profitable.” — J.L. Collins, [The Simple Path to Wealth: Your Road Map to Financial Independence and a Rich, Free Life](https://www.goodreads.com/work/quotes/51187846)
@@ -10,6 +10,8 @@ modified: 2026-08-03
 > “Make everything as simple as possible, but not simpler.” — Albert Einstein [^1]
 
 > “[To simplify before you understand the details is ignorance. To simplify after you understand the details is genius.” — James Clear](https://x.com/JamesClear/status/2017001941318906151)
+
+> “True simplicity is derived from so much more than just the absence of clutter and ornamentation. It’s about bringing order to complexity.” — Jonathan Ive, [As Little Design as Possible](https://www.goodreads.com/work/quotes/8879607)
 
 ---
 
