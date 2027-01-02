@@ -1,6 +1,6 @@
 ---
 title: How to use AI effectively
-modified: 2026-12-10
+modified: 2027-01-02
 ---
 
 > The dumbest person you know is currently being told “You’re absolutely right!” by ChatGPT.
@@ -41,7 +41,7 @@ AI is not just a tool, but an extension of our will, allowing us to accomplish f
 * Human completes the modal.
 * AI doesn’t start at a fixed level of intelligence — it interacts with you at your current level of ability, understanding, or skill, and then helps you improve from there.
 * 所有的瓶頸（Bottleneck）最終都回歸到人類自己身上，也就是「你的認知能力」與「你知不知道自己要／不要什麼」
-* 越來越多事情變得可以做，懂得如何取捨、[說不](how-to-say-no-with-grace-and-style.md)，決定 [不做](focus-is-about-saying-no.md) 哪些事情 [^2]，就變得至關重要。[^3] [^4]
+* 越來越多事情變得可以做，懂得如何取捨、[說不](how-to-say-no-with-grace-and-style.md)，決定 [不做](focus-is-about-saying-no.md) 哪些事情 [^2]，就變得至關重要。[^3] [^4] [^5]
 
 	> [“No amount of automated asset generation is going to fix a broken steering wheel.” — Luke Dicken](https://80.lv/articles/game-ai-expert-explains-where-ai-actually-belongs-in-game-development-and-the-risks)
 
@@ -71,17 +71,17 @@ Develop an _[experimental mindset](the-growth-mindset.md)_ when using AI—treat
 
 # For software development
 
-AI tools are a force multiplier. **Not for code generation** [^5], but for the hardest part of software development: learning new things, and _applying them appropriately_. **Don’t use it solely to gather information.** Treat it as a personalized learning companion/tutorial to explore ideas and deepen your understanding of key concepts. [^6] Be sure to [take notes](note-taking.md) along the way.
+AI tools are a force multiplier. **Not for code generation** [^6], but for the hardest part of software development: learning new things, and _applying them appropriately_. **Don’t use it solely to gather information.** Treat it as a personalized learning companion/tutorial to explore ideas and deepen your understanding of key concepts. [^7] Be sure to [take notes](note-taking.md) along the way.
 
 ---
 
-**Never consume “LLM copy-pasta” without scrutiny.** [^7] Always validate the information and think critically using your own understanding.
+**Never consume “LLM copy-pasta” without scrutiny.** [^8] Always validate the information and think critically using your own understanding.
 
 > In my opinion, the biggest issue is the complete lack of problem-solving and debugging skills. The second is an over-reliance—you can’t do anything without it guiding you step by step.
 
 ---
 
-A good LLM serves as a great groove-greaser / a productivity catalyst—helping you dive into focused work (e.g., boilerplates) or more informed research faster. It’s invaluable for <mark>filling in the gaps</mark>. [^8] For example, onboarding faster into unfamiliar codebases—ask AI to explain, summarize, or navigate the code.
+A good LLM serves as a great groove-greaser / a productivity catalyst—helping you dive into focused work (e.g., boilerplates) or more informed research faster. It’s invaluable for <mark>filling in the gaps</mark>. [^9] For example, onboarding faster into unfamiliar codebases—ask AI to explain, summarize, or navigate the code.
 
 ---
 
@@ -121,7 +121,8 @@ A good LLM serves as a great groove-greaser / a productivity catalyst—helping 
 [^2]: Rework is the expensive part of software. The longer a wrong direction runs before anyone catches it, the more the reversal costs. Measure that, not tool speed.
 [^3]: [當我們什麼都能做，還知道自己想做什麼嗎？](https://ryo.lu/journal/when-we-can-do-anything)
 [^4]: [用 AI 開發的三個體悟](https://wiwi.blog/blog/three-ai-takeaways)
-[^5]: Why? They often hallucinate confidently.（一本正經地胡說八道/講幹話、似是而非、包裝得煞有其事）
-[^6]: Surface knowledge is easy. Real knowledge still has to be earned.
-[^7]: Even when you copy code from elsewhere, you should always type it out manually. Why? It helps reinforce the syntax and structure in your mind. By physically typing the code, you engage more actively with it, which can lead to better understanding and retention.
-[^8]: Most of a software engineer’s work doesn’t involve writing everything from scratch, but rather adapting new requirements into layers of code shaped by generations of other engineers. In these situations, what’s truly needed is **[patience](a-man-who-is-a-master-of-patience-is-master-of-everything-else.md)**—and a deep understanding of how others have built and thought through the system.
+[^5]: [Less is more, more or less](https://jakub.kr/writing/less-is-more)
+[^6]: Why? They often hallucinate confidently.（一本正經地胡說八道/講幹話、似是而非、包裝得煞有其事）
+[^7]: Surface knowledge is easy. Real knowledge still has to be earned.
+[^8]: Even when you copy code from elsewhere, you should always type it out manually. Why? It helps reinforce the syntax and structure in your mind. By physically typing the code, you engage more actively with it, which can lead to better understanding and retention.
+[^9]: Most of a software engineer’s work doesn’t involve writing everything from scratch, but rather adapting new requirements into layers of code shaped by generations of other engineers. In these situations, what’s truly needed is **[patience](a-man-who-is-a-master-of-patience-is-master-of-everything-else.md)**—and a deep understanding of how others have built and thought through the system.
