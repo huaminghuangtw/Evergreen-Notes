@@ -1,6 +1,6 @@
 ---
 title: Die empty
-modified: 2026-12-29
+modified: 2026-12-31
 ---
 
 > [Treat each day as a new opportunity to give/share your best creative ideas to the world, making sure you don’t die with your potential unfulfilled.](https://www.goodreads.com/book/show/16158560-die-empty) [^5]
@@ -14,3 +14,7 @@ modified: 2026-12-29
 ---
 
 _[Die Empty: Unleash Your Best Work Every Day](https://www.toddhenry.com/dieempty)_ by Todd Henry
+
+---
+
+[lazy ambitious. the worst kind of stuck.](https://shrinidhiiyer.substack.com/p/lazy-ambitious-the-worst-kind-of)
